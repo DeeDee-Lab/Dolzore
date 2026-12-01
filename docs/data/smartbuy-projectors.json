@@ -1,19 +1,19 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-01T02:09:55.763890+00:00",
+  "generatedAt": "2026-12-01T19:22:22.931750+00:00",
   "source": "github-hosted-public-market-snapshot",
   "used": [],
   "newItems": [],
   "observedUsed": [
     {
-      "title": "BenQ TK705STi 4K 短焦点プロジェクター 家庭用/3000ANSIルーメン/LED/自動縦横台形補正/Googlep｜Yahoo!フリマ（旧PayPayフリマ）",
+      "title": "BenQ TK705STi 4K Smart Home Entertainment Projector Google TV搭載 4K TV搭載 Google｜Yahoo!フリマ（旧PayPayフリマ）",
       "model": "BenQ TK705STi",
       "market": "yahoo_flea",
       "marketLabel": "Yahoo!フリマ",
-      "price": 292630,
+      "price": 180000,
       "priceStatus": "over_target",
-      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/user/097632e62078d8f5a38136798f3b714c4d8db9107808c105c519a6b33baf3442/i-img500x500-17917178845397yqksyk275.jpg",
-      "url": "https://paypayfleamarket.yahoo.co.jp/item/r1247955893"
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/c2a201edaca6fd9c22320ca72863cde3b8722fb95f7b6e6e78b4ba424f8663d2/i-img1200x900-17961032760004r9gvui1273.jpg",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/f1254453424"
     }
   ],
   "modelSummaries": [
@@ -29,14 +29,14 @@
       "strongBuy": 130000,
       "consider": 145000,
       "bestUsed": {
-        "title": "BenQ TK705STi 4K 短焦点プロジェクター 家庭用/3000ANSIルーメン/LED/自動縦横台形補正/Googlep｜Yahoo!フリマ（旧PayPayフリマ）",
+        "title": "BenQ TK705STi 4K Smart Home Entertainment Projector Google TV搭載 4K TV搭載 Google｜Yahoo!フリマ（旧PayPayフリマ）",
         "model": "BenQ TK705STi",
         "market": "yahoo_flea",
         "marketLabel": "Yahoo!フリマ",
-        "price": 292630,
+        "price": 180000,
         "priceStatus": "over_target",
-        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/user/097632e62078d8f5a38136798f3b714c4d8db9107808c105c519a6b33baf3442/i-img500x500-17917178845397yqksyk275.jpg",
-        "url": "https://paypayfleamarket.yahoo.co.jp/item/r1247955893"
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/c2a201edaca6fd9c22320ca72863cde3b8722fb95f7b6e6e78b4ba424f8663d2/i-img1200x900-17961032760004r9gvui1273.jpg",
+        "url": "https://paypayfleamarket.yahoo.co.jp/item/f1254453424"
       },
       "bestNew": null
     },
