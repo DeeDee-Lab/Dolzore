@@ -30,7 +30,20 @@
       "previewReady": false,
       "sceneJa": "Vlog / 料理 / 旅行 / 解説",
       "sceneEn": "Vlog · Food · Travel · Explainer",
-      "descriptionJa": "朝のVlog・料理・旅行動画のオープニング向け。明るく清潔な始まりを作りたいとき。"
+      "descriptionJa": "朝のVlog・料理・旅行動画のオープニング向け。明るく清潔な始まりを作りたいとき。",
+      "descriptionEn": "Give the first frame a fresh, optimistic feel. A natural choice for opening a morning vlog, a recipe video or the start of a journey.",
+      "tagsEn": [
+        "bright",
+        "morning",
+        "vlog",
+        "food video",
+        "travel"
+      ],
+      "videoScenesEn": [
+        "Morning vlog opening",
+        "breakfast preparation",
+        "travel departure montage"
+      ]
     },
     {
       "id": "BGM-002",
@@ -47,7 +60,20 @@
       "previewReady": false,
       "sceneJa": "Vlog / 料理 / 旅行 / 日常 / 商品紹介 / 解説",
       "sceneEn": "Vlog · Food · Travel · Lifestyle",
-      "descriptionJa": "日常Vlog・商品紹介・旅行動画向け。明るい雰囲気を最後まで保ちたいとき。"
+      "descriptionJa": "日常Vlog・商品紹介・旅行動画向け。明るい雰囲気を最後まで保ちたいとき。",
+      "descriptionEn": "Keep everyday moments feeling sunny from the first shot to the last. Try it behind casual routines, travel highlights or a product walkthrough.",
+      "tagsEn": [
+        "upbeat",
+        "daily life",
+        "vlog",
+        "travel",
+        "product video"
+      ],
+      "videoScenesEn": [
+        "Day-in-the-life edit",
+        "travel recap",
+        "product walkthrough"
+      ]
     },
     {
       "id": "BGM-003",
@@ -64,7 +90,20 @@
       "previewReady": false,
       "sceneJa": "Vlog / 旅行 / 料理 / ライフスタイル / 解説",
       "sceneEn": "Vlog · Travel · Food · Lifestyle",
-      "descriptionJa": "旅行・料理・ライフスタイル動画向け。カットの切り替えを軽く自然につなぎたいとき。"
+      "descriptionJa": "旅行・料理・ライフスタイル動画向け。カットの切り替えを軽く自然につなぎたいとき。",
+      "descriptionEn": "Bring an easy sense of movement to everyday footage. Use it to connect walking shots, cooking sequences and lifestyle transitions without making the edit feel rushed.",
+      "tagsEn": [
+        "light",
+        "easygoing",
+        "lifestyle",
+        "travel vlog",
+        "food video"
+      ],
+      "videoScenesEn": [
+        "Travel transitions",
+        "kitchen montage",
+        "lifestyle recap"
+      ]
     },
     {
       "id": "BGM-004",
@@ -81,7 +120,20 @@
       "previewReady": false,
       "sceneJa": "料理 / レシピ / フード動画",
       "sceneEn": "Food",
-      "descriptionJa": "料理・レシピ・フード動画向け。調理音や手元を邪魔せず、清潔感を足したいとき。"
+      "descriptionJa": "料理・レシピ・フード動画向け。調理音や手元を邪魔せず、清潔感を足したいとき。",
+      "descriptionEn": "Set a fresh backdrop for the work happening at the counter. Leave room for chopping sounds, hands in motion and the details of a recipe.",
+      "tagsEn": [
+        "fresh",
+        "recipe",
+        "cooking",
+        "food video",
+        "kitchen"
+      ],
+      "videoScenesEn": [
+        "Ingredient preparation",
+        "recipe demonstration",
+        "plating close-ups"
+      ]
     },
     {
       "id": "BGM-005",
@@ -98,7 +150,20 @@
       "previewReady": true,
       "sceneJa": "旅行 / ロードトリップ / Vlog",
       "sceneEn": "Travel · Road Trip · Vlog",
-      "descriptionJa": "旅行Vlog・ロードトリップ向け。出発シーンや移動カットに前向きな流れを作りたいとき。"
+      "descriptionJa": "旅行Vlog・ロードトリップ向け。出発シーンや移動カットに前向きな流れを作りたいとき。",
+      "descriptionEn": "Frame the excitement of setting out on a new trip. Use it for departure shots, roadside views and transitions between destinations.",
+      "tagsEn": [
+        "optimistic",
+        "road trip",
+        "travel",
+        "vlog",
+        "departure"
+      ],
+      "videoScenesEn": [
+        "Road-trip opening",
+        "moving landscape montage",
+        "destination transitions"
+      ]
     },
     {
       "id": "BGM-006",
@@ -115,7 +180,20 @@
       "previewReady": false,
       "sceneJa": "カフェ / ライフスタイル / 商品撮影",
       "sceneEn": "Cafe · Lifestyle · Product",
-      "descriptionJa": "カフェ・商品撮影・ライフスタイル動画向け。落ち着いた商品カットに居心地のよさを足したいとき。"
+      "descriptionJa": "カフェ・商品撮影・ライフスタイル動画向け。落ち着いた商品カットに居心地のよさを足したいとき。",
+      "descriptionEn": "Give cafe footage and product close-ups an inviting, unhurried feel. Pair it with small details that deserve a little breathing room.",
+      "tagsEn": [
+        "cozy",
+        "cafe",
+        "lifestyle",
+        "product video",
+        "relaxed"
+      ],
+      "videoScenesEn": [
+        "Cafe tour video",
+        "tabletop product footage",
+        "slow lifestyle montage"
+      ]
     },
     {
       "id": "BGM-007",
@@ -132,7 +210,20 @@
       "previewReady": true,
       "sceneJa": "解説 / 教育 / ナレーション",
       "sceneEn": "Explainer · Education · Voiceover",
-      "descriptionJa": "解説・教育・ナレーション動画向け。声を主役にしたまま、無音感だけを減らしたいとき。"
+      "descriptionJa": "解説・教育・ナレーション動画向け。声を主役にしたまま、無音感だけを減らしたいとき。",
+      "descriptionEn": "Keep the explanation at the center of the edit. A practical choice for narrated demonstrations, educational videos and clear step-by-step visuals.",
+      "tagsEn": [
+        "clear",
+        "explainer",
+        "education",
+        "voiceover",
+        "tutorial"
+      ],
+      "videoScenesEn": [
+        "Narrated lesson",
+        "screen demonstration",
+        "instructional overview"
+      ]
     },
     {
       "id": "BGM-008",
@@ -149,7 +240,20 @@
       "previewReady": false,
       "sceneJa": "企業紹介 / プレゼン / サービス説明",
       "sceneEn": "Business · Presentation",
-      "descriptionJa": "企業紹介・サービス説明・プレゼン動画向け。堅すぎず、信頼感のある背景にしたいとき。"
+      "descriptionJa": "企業紹介・サービス説明・プレゼン動画向け。堅すぎず、信頼感のある背景にしたいとき。",
+      "descriptionEn": "Give a company introduction a friendly, professional tone without making it feel overly formal. Try it in a service-overview video or a recorded presentation.",
+      "tagsEn": [
+        "professional",
+        "light",
+        "business",
+        "presentation video",
+        "company profile"
+      ],
+      "videoScenesEn": [
+        "Company profile video",
+        "service explainer video",
+        "recorded presentation opening"
+      ]
     },
     {
       "id": "BGM-009",
@@ -166,7 +270,20 @@
       "previewReady": false,
       "sceneJa": "街歩き / 観光 / 旅行Vlog",
       "sceneEn": "Urban · Travel",
-      "descriptionJa": "街歩き・観光・旅行Vlog向け。歩くテンポに合わせて映像を軽快につなぎたいとき。"
+      "descriptionJa": "街歩き・観光・旅行Vlog向け。歩くテンポに合わせて映像を軽快につなぎたいとき。",
+      "descriptionEn": "Give a city walk a sense of easy forward movement. Pair it with street scenes, sightseeing clips and transitions between places.",
+      "tagsEn": [
+        "urban",
+        "travel",
+        "walking",
+        "city vlog",
+        "light"
+      ],
+      "videoScenesEn": [
+        "Street-walk montage",
+        "sightseeing recap",
+        "travel route edit"
+      ]
     },
     {
       "id": "BGM-010",
@@ -183,7 +300,20 @@
       "previewReady": true,
       "sceneJa": "商品紹介 / アプリデモ",
       "sceneEn": "Product · App Demo",
-      "descriptionJa": "商品紹介・アプリデモ向け。商品や画面を主役にしたまま、編集へリズムを足したいとき。"
+      "descriptionJa": "商品紹介・アプリデモ向け。商品や画面を主役にしたまま、編集へリズムを足したいとき。",
+      "descriptionEn": "Put the product or screen at the center of the frame while giving the edit a clear sense of rhythm. Suitable for feature introductions and app walkthroughs.",
+      "tagsEn": [
+        "product video",
+        "app demo",
+        "presentation",
+        "rhythmic",
+        "showcase"
+      ],
+      "videoScenesEn": [
+        "Feature walkthrough",
+        "product close-ups",
+        "app demonstration"
+      ]
     },
     {
       "id": "BGM-011",
@@ -200,7 +330,20 @@
       "previewReady": false,
       "sceneJa": "家族 / 日常 / 思い出",
       "sceneEn": "Family · Lifestyle · Memories",
-      "descriptionJa": "家族Vlog・日常・思い出動画向け。何気ない場面を温かい記録として見せたいとき。"
+      "descriptionJa": "家族Vlog・日常・思い出動画向け。何気ない場面を温かい記録として見せたいとき。",
+      "descriptionEn": "Give ordinary family moments the warmth of a memory worth keeping. Pair it with everyday outings, shared routines and home-video recaps.",
+      "tagsEn": [
+        "warm",
+        "family",
+        "memories",
+        "lifestyle",
+        "vlog"
+      ],
+      "videoScenesEn": [
+        "Family outing recap",
+        "home video montage",
+        "daily-life vlog"
+      ]
     },
     {
       "id": "BGM-012",
@@ -217,7 +360,20 @@
       "previewReady": false,
       "sceneJa": "朝ルーティン / 生活Vlog",
       "sceneEn": "Morning · Lifestyle",
-      "descriptionJa": "朝ルーティン・生活Vlog向け。支度や準備の連続カットを心地よく見せたいとき。"
+      "descriptionJa": "朝ルーティン・生活Vlog向け。支度や準備の連続カットを心地よく見せたいとき。",
+      "descriptionEn": "Give a sequence of morning tasks a comfortable sense of continuity. Use it to connect getting ready, making breakfast and stepping into the day.",
+      "tagsEn": [
+        "morning",
+        "routine",
+        "lifestyle",
+        "vlog",
+        "gentle"
+      ],
+      "videoScenesEn": [
+        "Morning routine edit",
+        "breakfast sequence",
+        "get-ready montage"
+      ]
     },
     {
       "id": "BGM-013",
@@ -234,7 +390,20 @@
       "previewReady": false,
       "sceneJa": "SaaS / アプリ / テック解説",
       "sceneEn": "Technology",
-      "descriptionJa": "SaaS・アプリ・テック解説向け。画面録画や操作説明を単調に見せたくないとき。"
+      "descriptionJa": "SaaS・アプリ・テック解説向け。画面録画や操作説明を単調に見せたくないとき。",
+      "descriptionEn": "Keep technology explanations moving without pulling attention away from the interface. Try it behind software walkthroughs and screen-recorded tutorials.",
+      "tagsEn": [
+        "technology",
+        "software",
+        "screen recording",
+        "app demo",
+        "explainer"
+      ],
+      "videoScenesEn": [
+        "SaaS walkthrough",
+        "software tutorial",
+        "feature explanation"
+      ]
     },
     {
       "id": "BGM-014",
@@ -251,7 +420,20 @@
       "previewReady": false,
       "sceneJa": "ハンドメイド / クラフト / 小さなお店",
       "sceneEn": "Craft · Small Business",
-      "descriptionJa": "ハンドメイド・クラフト・小さなお店の紹介向け。手仕事の細部をやさしく見せたいとき。"
+      "descriptionJa": "ハンドメイド・クラフト・小さなお店の紹介向け。手仕事の細部をやさしく見せたいとき。",
+      "descriptionEn": "Highlight the care that goes into handmade objects. Give close-ups of tools, materials and finished pieces a friendly, approachable setting.",
+      "tagsEn": [
+        "craft",
+        "handmade",
+        "small business",
+        "warm",
+        "product video"
+      ],
+      "videoScenesEn": [
+        "Maker profile",
+        "craft process video",
+        "shop introduction video"
+      ]
     },
     {
       "id": "BGM-015",
@@ -268,7 +450,20 @@
       "previewReady": false,
       "sceneJa": "料理 / レシピ / 調理工程",
       "sceneEn": "Food",
-      "descriptionJa": "料理・レシピ・調理工程動画向け。テンポの速い工程や早送りを楽しく見せたいとき。"
+      "descriptionJa": "料理・レシピ・調理工程動画向け。テンポの速い工程や早送りを楽しく見せたいとき。",
+      "descriptionEn": "Bring a cheerful feel to quick kitchen edits and recipe steps. Use it when a preparation montage needs to feel lively rather than hurried.",
+      "tagsEn": [
+        "cooking",
+        "recipe",
+        "cheerful",
+        "food video",
+        "process"
+      ],
+      "videoScenesEn": [
+        "Recipe time-lapse",
+        "quick prep montage",
+        "cooking tutorial"
+      ]
     },
     {
       "id": "BGM-016",
@@ -285,7 +480,20 @@
       "previewReady": false,
       "sceneJa": "How-to / 教育 / 長い解説",
       "sceneEn": "Tutorial · Education · Explainer",
-      "descriptionJa": "How-to・教育・長めの解説動画向け。説明を邪魔せず、長時間でも聞き疲れしにくくしたいとき。"
+      "descriptionJa": "How-to・教育・長めの解説動画向け。説明を邪魔せず、長時間でも聞き疲れしにくくしたいとき。",
+      "descriptionEn": "Give a longer lesson a gentle backdrop so the viewer can stay with the explanation. Try it for how-to videos, recorded lessons and extended video walkthroughs.",
+      "tagsEn": [
+        "gentle",
+        "tutorial",
+        "education",
+        "explainer",
+        "voiceover"
+      ],
+      "videoScenesEn": [
+        "Long-form tutorial",
+        "recorded lesson",
+        "guided walkthrough"
+      ]
     },
     {
       "id": "BGM-017",
@@ -302,7 +510,20 @@
       "previewReady": false,
       "sceneJa": "落ち着いたVlog / 静かな旅行",
       "sceneEn": "Vlog · Travel",
-      "descriptionJa": "静かなVlog・旅行・風景動画向け。落ち着いた映像を暗くしすぎず前向きに見せたいとき。"
+      "descriptionJa": "静かなVlog・旅行・風景動画向け。落ち着いた映像を暗くしすぎず前向きに見せたいとき。",
+      "descriptionEn": "Let quiet scenes feel hopeful rather than lonely. A fitting editorial choice for reflective travel footage, scenic views and slower vlogs.",
+      "tagsEn": [
+        "calm",
+        "hopeful",
+        "travel",
+        "landscape",
+        "vlog"
+      ],
+      "videoScenesEn": [
+        "Quiet landscape montage",
+        "reflective travel vlog",
+        "slow scenic edit"
+      ]
     },
     {
       "id": "BGM-018",
@@ -319,7 +540,20 @@
       "previewReady": false,
       "sceneJa": "ライフスタイル / ファッション",
       "sceneEn": "Lifestyle · Fashion",
-      "descriptionJa": "ライフスタイル・ファッション動画向け。服・小物・日常のカットを軽やかに見せたいとき。"
+      "descriptionJa": "ライフスタイル・ファッション動画向け。服・小物・日常のカットを軽やかに見せたいとき。",
+      "descriptionEn": "Give outfits, accessories and everyday details a light, friendly presentation. Use it for wardrobe edits and approachable lifestyle footage.",
+      "tagsEn": [
+        "lifestyle",
+        "fashion",
+        "light",
+        "friendly",
+        "accessories"
+      ],
+      "videoScenesEn": [
+        "Outfit montage",
+        "accessory close-ups",
+        "lifestyle video"
+      ]
     },
     {
       "id": "BGM-019",
@@ -336,7 +570,20 @@
       "previewReady": false,
       "sceneJa": "成果報告 / 公開 / 小さな祝福",
       "sceneEn": "Announcement · Launch · Celebration",
-      "descriptionJa": "公開報告・成果発表・小さなお祝い動画向け。うれしいニュースを大げさにしすぎず伝えたいとき。"
+      "descriptionJa": "公開報告・成果発表・小さなお祝い動画向け。うれしいニュースを大げさにしすぎず伝えたいとき。",
+      "descriptionEn": "Mark a small win without turning it into a grand spectacle. Try it for launch recaps, milestone updates or a modest celebration on screen.",
+      "tagsEn": [
+        "celebration",
+        "announcement",
+        "launch",
+        "positive",
+        "milestone"
+      ],
+      "videoScenesEn": [
+        "Project announcement",
+        "milestone recap",
+        "launch reveal"
+      ]
     },
     {
       "id": "BGM-020",
@@ -353,7 +600,20 @@
       "previewReady": true,
       "sceneJa": "作業 / 勉強 / デスクワーク / コーディング",
       "sceneEn": "Work · Study · Coding",
-      "descriptionJa": "作業・勉強・デスクワーク・コーディング動画向け。長回しを静かに見続けられる背景が欲しいとき。"
+      "descriptionJa": "作業・勉強・デスクワーク・コーディング動画向け。長回しを静かに見続けられる背景が欲しいとき。",
+      "descriptionEn": "Give long shots of work or study a quiet sense of continuity. Try it behind filmed desk routines, recorded coding sessions and productivity footage.",
+      "tagsEn": [
+        "work",
+        "study",
+        "coding",
+        "calm",
+        "productivity"
+      ],
+      "videoScenesEn": [
+        "Study vlog",
+        "desk-work montage",
+        "coding session video"
+      ]
     },
     {
       "id": "BGM-021",
@@ -370,7 +630,20 @@
       "previewReady": false,
       "sceneJa": "物件紹介 / 内覧 / 不動産",
       "sceneEn": "Real Estate",
-      "descriptionJa": "物件紹介・内覧・不動産動画向け。部屋の広さや清潔感を邪魔せず見せたいとき。"
+      "descriptionJa": "物件紹介・内覧・不動産動画向け。部屋の広さや清潔感を邪魔せず見せたいとき。",
+      "descriptionEn": "Make room for the space itself in a property video. Pair it with clean interior shots, room-to-room transitions and views of the layout.",
+      "tagsEn": [
+        "real estate",
+        "interior",
+        "property tour",
+        "clean",
+        "architecture"
+      ],
+      "videoScenesEn": [
+        "Room walkthrough",
+        "property overview",
+        "interior showcase"
+      ]
     },
     {
       "id": "BGM-022",
@@ -387,7 +660,20 @@
       "previewReady": false,
       "sceneJa": "ホテル / 上質旅行 / 宿泊施設",
       "sceneEn": "Hotel · Luxury Travel",
-      "descriptionJa": "ホテル・宿泊施設・上質な旅行動画向け。客室や施設の質感を落ち着いて見せたいとき。"
+      "descriptionJa": "ホテル・宿泊施設・上質な旅行動画向け。客室や施設の質感を落ち着いて見せたいとき。",
+      "descriptionEn": "Present a stay with a measured, refined mood. Let guest-room details, views and hospitality footage carry the story.",
+      "tagsEn": [
+        "hotel",
+        "travel",
+        "refined",
+        "hospitality",
+        "interior"
+      ],
+      "videoScenesEn": [
+        "Hotel room tour",
+        "accommodation overview",
+        "travel stay recap"
+      ]
     },
     {
       "id": "BGM-023",
@@ -404,7 +690,20 @@
       "previewReady": true,
       "sceneJa": "美容 / スキンケア",
       "sceneEn": "Beauty",
-      "descriptionJa": "美容・スキンケア・コスメ動画向け。肌や商品の質感を清潔でやわらかく見せたいとき。"
+      "descriptionJa": "美容・スキンケア・コスメ動画向け。肌や商品の質感を清潔でやわらかく見せたいとき。",
+      "descriptionEn": "Give skincare and beauty close-ups a fresh, soft presentation. Let the texture of the products and the details of the routine remain the focus.",
+      "tagsEn": [
+        "beauty",
+        "skincare",
+        "clean",
+        "soft",
+        "cosmetics"
+      ],
+      "videoScenesEn": [
+        "Skincare routine video",
+        "texture close-ups",
+        "cosmetics showcase"
+      ]
     },
     {
       "id": "BGM-024",
@@ -421,7 +720,20 @@
       "previewReady": false,
       "sceneJa": "フィットネス / 運動 / アクティブ",
       "sceneEn": "Fitness · Sports",
-      "descriptionJa": "フィットネス・運動・アクティブ動画向け。動きのあるカットに前進感を足したいとき。"
+      "descriptionJa": "フィットネス・運動・アクティブ動画向け。動きのあるカットに前進感を足したいとき。",
+      "descriptionEn": "Add a sense of forward motion to footage of people in action. Use it for workout edits, fitness routines or active lifestyle sequences.",
+      "tagsEn": [
+        "fitness",
+        "sports",
+        "movement",
+        "energetic",
+        "active lifestyle"
+      ],
+      "videoScenesEn": [
+        "Workout montage",
+        "training recap",
+        "active lifestyle video"
+      ]
     },
     {
       "id": "BGM-025",
@@ -438,7 +750,20 @@
       "previewReady": false,
       "sceneJa": "ウェルネス / ストレッチ / ヨガ",
       "sceneEn": "Wellness",
-      "descriptionJa": "ヨガ・ストレッチ・ウェルネス動画向け。ゆっくりした呼吸や動作を落ち着いて見せたいとき。"
+      "descriptionJa": "ヨガ・ストレッチ・ウェルネス動画向け。ゆっくりした呼吸や動作を落ち着いて見せたいとき。",
+      "descriptionEn": "Leave space for slow movement and measured pacing. Pair it with filmed stretching demonstrations, yoga footage and wellness routine videos.",
+      "tagsEn": [
+        "wellness",
+        "yoga",
+        "stretching",
+        "calm",
+        "slow movement"
+      ],
+      "videoScenesEn": [
+        "Stretching demonstration",
+        "yoga routine video",
+        "wellness montage"
+      ]
     },
     {
       "id": "BGM-026",
@@ -455,7 +780,20 @@
       "previewReady": false,
       "sceneJa": "ポッドキャスト / 対談 / 会話",
       "sceneEn": "Podcast · Interview · Talk",
-      "descriptionJa": "ポッドキャスト・対談・会話動画向け。会話を邪魔せず、間や無音だけを自然に埋めたいとき。"
+      "descriptionJa": "ポッドキャスト・対談・会話動画向け。会話を邪魔せず、間や無音だけを自然に埋めたいとき。",
+      "descriptionEn": "Keep the conversation in the foreground. Use it as a suggested backdrop for pauses, introductions and transitions in an interview or discussion video.",
+      "tagsEn": [
+        "video podcast",
+        "interview",
+        "conversation",
+        "voiceover",
+        "subtle"
+      ],
+      "videoScenesEn": [
+        "Video podcast introduction",
+        "interview transition",
+        "discussion recap"
+      ]
     },
     {
       "id": "BGM-027",
@@ -472,7 +810,20 @@
       "previewReady": false,
       "sceneJa": "ゲーム配信 / 実況 / 配信",
       "sceneEn": "Gaming · Streaming",
-      "descriptionJa": "ゲーム配信・実況・ライブ配信向け。待機画面や雑談パートを明るく保ちたいとき。"
+      "descriptionJa": "ゲーム配信・実況・ライブ配信向け。待機画面や雑談パートを明るく保ちたいとき。",
+      "descriptionEn": "Give a recorded gaming video a playful feel from its opening scene. Try it behind gameplay highlights, edited chat recaps and lighthearted transitions.",
+      "tagsEn": [
+        "gaming",
+        "playful",
+        "recorded stream highlights",
+        "video intro",
+        "casual"
+      ],
+      "videoScenesEn": [
+        "Recorded gameplay highlights",
+        "edited gaming video intro",
+        "recorded chat recap"
+      ]
     },
     {
       "id": "BGM-028",
@@ -489,7 +840,20 @@
       "previewReady": false,
       "sceneJa": "ペット / 家族 / 日常",
       "sceneEn": "Pets · Family · Lifestyle",
-      "descriptionJa": "ペット・家族・日常動画向け。かわいい表情や小さな動きを楽しく見せたいとき。"
+      "descriptionJa": "ペット・家族・日常動画向け。かわいい表情や小さな動きを楽しく見せたいとき。",
+      "descriptionEn": "Bring a little extra charm to small gestures and expressive pet close-ups. A cheerful choice for family footage and everyday animal moments.",
+      "tagsEn": [
+        "pets",
+        "family",
+        "playful",
+        "cheerful",
+        "lifestyle"
+      ],
+      "videoScenesEn": [
+        "Pet montage",
+        "family vlog",
+        "animal close-ups"
+      ]
     },
     {
       "id": "BGM-029",
@@ -506,7 +870,20 @@
       "previewReady": false,
       "sceneJa": "DIY / リフォーム / 工程動画",
       "sceneEn": "DIY · Renovation · Process",
-      "descriptionJa": "DIY・リフォーム・工程動画向け。作業が進んでいく過程と達成感を分かりやすく見せたいとき。"
+      "descriptionJa": "DIY・リフォーム・工程動画向け。作業が進んでいく過程と達成感を分かりやすく見せたいとき。",
+      "descriptionEn": "Show the satisfaction of a project taking shape. Pair it with renovation progress, hands-on tasks and step-by-step DIY footage.",
+      "tagsEn": [
+        "diy",
+        "renovation",
+        "craft",
+        "process",
+        "progress"
+      ],
+      "videoScenesEn": [
+        "DIY process video",
+        "renovation recap",
+        "project milestone montage"
+      ]
     },
     {
       "id": "BGM-030",
@@ -523,7 +900,20 @@
       "previewReady": false,
       "sceneJa": "工事 / 建築 / タイムラプス",
       "sceneEn": "Construction · Architecture · Time-Lapse",
-      "descriptionJa": "建築・工事・タイムラプス向け。工程が進む映像に力強さと前進感を足したいとき。"
+      "descriptionJa": "建築・工事・タイムラプス向け。工程が進む映像に力強さと前進感を足したいとき。",
+      "descriptionEn": "Give a construction sequence a purposeful sense of progress. Use it for architecture footage, site time-lapses and edits that follow work through its stages.",
+      "tagsEn": [
+        "construction",
+        "architecture",
+        "time lapse",
+        "progress",
+        "purposeful"
+      ],
+      "videoScenesEn": [
+        "Construction time-lapse",
+        "site progress video",
+        "architecture showcase"
+      ]
     },
     {
       "id": "BGM-031",
@@ -540,7 +930,20 @@
       "previewReady": false,
       "sceneJa": "車 / 自動車紹介",
       "sceneEn": "Automotive",
-      "descriptionJa": "車・自動車紹介動画向け。外装・内装・走行カットをすっきり洗練して見せたいとき。"
+      "descriptionJa": "車・自動車紹介動画向け。外装・内装・走行カットをすっきり洗練して見せたいとき。",
+      "descriptionEn": "Give exterior details, cabin views and driving footage a polished presentation. Use it when the vehicle should remain the focus of the edit.",
+      "tagsEn": [
+        "automotive",
+        "car video",
+        "polished",
+        "detail shots",
+        "showcase"
+      ],
+      "videoScenesEn": [
+        "Vehicle walkthrough",
+        "interior detail reel",
+        "driving montage"
+      ]
     },
     {
       "id": "BGM-032",
@@ -557,7 +960,20 @@
       "previewReady": false,
       "sceneJa": "開封 / 商品レビュー / 紹介",
       "sceneEn": "Unboxing · Review · Product",
-      "descriptionJa": "開封・商品レビュー動画向け。箱を開ける瞬間や初見リアクションに期待感を足したいとき。"
+      "descriptionJa": "開封・商品レビュー動画向け。箱を開ける瞬間や初見リアクションに期待感を足したいとき。",
+      "descriptionEn": "Build a little anticipation around the moment a package opens. Try it for first impressions, product reviews and reveal sequences.",
+      "tagsEn": [
+        "unboxing",
+        "product review",
+        "reveal",
+        "bright",
+        "anticipation"
+      ],
+      "videoScenesEn": [
+        "Unboxing video",
+        "first-impression recap",
+        "product reveal"
+      ]
     },
     {
       "id": "BGM-033",
@@ -574,7 +990,20 @@
       "previewReady": false,
       "sceneJa": "ファッション / ルックブック",
       "sceneEn": "Fashion",
-      "descriptionJa": "ファッション・ルックブック向け。コーデやシーンの切り替えを都会的にまとめたいとき。"
+      "descriptionJa": "ファッション・ルックブック向け。コーデやシーンの切り替えを都会的にまとめたいとき。",
+      "descriptionEn": "Give outfit changes and lookbook transitions a modern, city-inspired feel. Pair it with clean wardrobe shots and styling details.",
+      "tagsEn": [
+        "fashion",
+        "lookbook",
+        "modern",
+        "urban",
+        "style"
+      ],
+      "videoScenesEn": [
+        "Lookbook edit",
+        "outfit transitions",
+        "fashion detail video"
+      ]
     },
     {
       "id": "BGM-034",
@@ -591,7 +1020,20 @@
       "previewReady": false,
       "sceneJa": "金融 / ビジネス解説",
       "sceneEn": "Finance · Business",
-      "descriptionJa": "金融・ビジネス解説動画向け。数字や資料を落ち着いて信頼感のある印象で見せたいとき。"
+      "descriptionJa": "金融・ビジネス解説動画向け。数字や資料を落ち着いて信頼感のある印象で見せたいとき。",
+      "descriptionEn": "Give business and finance explanations a composed setting. Use it in videos with charts, slides and narrated analyses where the information needs to lead.",
+      "tagsEn": [
+        "business",
+        "finance",
+        "explainer",
+        "presentation",
+        "composed"
+      ],
+      "videoScenesEn": [
+        "Financial explainer",
+        "chart walkthrough",
+        "business presentation"
+      ]
     },
     {
       "id": "BGM-035",
@@ -608,7 +1050,20 @@
       "previewReady": false,
       "sceneJa": "クリニック / ウェルネス説明",
       "sceneEn": "Medical · Wellness",
-      "descriptionJa": "クリニック・医療系説明・ウェルネス動画向け。不安を煽らず、安心感を保って説明したいとき。"
+      "descriptionJa": "クリニック・医療系説明・ウェルネス動画向け。不安を煽らず、安心感を保って説明したいとき。",
+      "descriptionEn": "Give a clinic or wellness explainer a calm, approachable setting. Keep the spoken information and practical details at the center of the video.",
+      "tagsEn": [
+        "medical explainer",
+        "wellness",
+        "calm",
+        "voiceover",
+        "education"
+      ],
+      "videoScenesEn": [
+        "Clinic information video",
+        "wellness overview",
+        "narrated care explanation"
+      ]
     },
     {
       "id": "BGM-036",
@@ -625,7 +1080,20 @@
       "previewReady": false,
       "sceneJa": "自然 / ドローン / 風景",
       "sceneEn": "Nature · Drone · Landscape",
-      "descriptionJa": "自然・ドローン・風景動画向け。広い景色や引きのカットに開放感を足したいとき。"
+      "descriptionJa": "自然・ドローン・風景動画向け。広い景色や引きのカットに開放感を足したいとき。",
+      "descriptionEn": "Give wide views a sense of openness. Try it with landscape shots, aerial footage and scenic transitions that invite the viewer to look outward.",
+      "tagsEn": [
+        "nature",
+        "landscape",
+        "aerial",
+        "open",
+        "scenic"
+      ],
+      "videoScenesEn": [
+        "Landscape montage",
+        "drone footage edit",
+        "nature travel video"
+      ]
     },
     {
       "id": "BGM-037",
@@ -642,7 +1110,20 @@
       "previewReady": true,
       "sceneJa": "結婚式 / 思い出 / 家族イベント",
       "sceneEn": "Wedding · Memories · Family",
-      "descriptionJa": "結婚式・家族イベント・思い出動画向け。大切な場面を温かく、余韻を残して見せたいとき。"
+      "descriptionJa": "結婚式・家族イベント・思い出動画向け。大切な場面を温かく、余韻を残して見せたいとき。",
+      "descriptionEn": "Give meaningful moments a warm setting that leaves space for the emotion of the footage. Try it for wedding recaps, family events and memory films.",
+      "tagsEn": [
+        "wedding",
+        "family",
+        "memories",
+        "warm",
+        "reflection"
+      ],
+      "videoScenesEn": [
+        "Wedding highlight video",
+        "family event recap",
+        "memory montage"
+      ]
     },
     {
       "id": "BGM-038",
@@ -659,7 +1140,20 @@
       "previewReady": false,
       "sceneJa": "イベント振り返り / 成果紹介",
       "sceneEn": "Event · Showcase",
-      "descriptionJa": "イベント振り返り・成果紹介動画向け。ダイジェストを前向きに締めたいとき。"
+      "descriptionJa": "イベント振り返り・成果紹介動画向け。ダイジェストを前向きに締めたいとき。",
+      "descriptionEn": "Finish an event recap with an uplifting feeling. Use it behind showcase footage, highlights and final shots of a shared achievement.",
+      "tagsEn": [
+        "event",
+        "showcase",
+        "uplifting",
+        "recap",
+        "celebration"
+      ],
+      "videoScenesEn": [
+        "Event highlight edit",
+        "showcase video",
+        "achievement recap"
+      ]
     },
     {
       "id": "BGM-039",
@@ -676,7 +1170,20 @@
       "previewReady": false,
       "sceneJa": "飲食店 / メニュー / 料理紹介",
       "sceneEn": "Restaurant · Food",
-      "descriptionJa": "飲食店・メニュー・料理紹介動画向け。料理を温かく、おいしそうに見せたいとき。"
+      "descriptionJa": "飲食店・メニュー・料理紹介動画向け。料理を温かく、おいしそうに見せたいとき。",
+      "descriptionEn": "Frame food and restaurant details with a welcoming mood. Pair it with plated dishes, menu introductions and footage of a meal coming together.",
+      "tagsEn": [
+        "restaurant",
+        "food video",
+        "menu",
+        "warm",
+        "dining"
+      ],
+      "videoScenesEn": [
+        "Restaurant introduction video",
+        "menu showcase",
+        "plating footage"
+      ]
     },
     {
       "id": "BGM-040",
@@ -693,7 +1200,20 @@
       "previewReady": false,
       "sceneJa": "カフェ / コーヒー / ベーカリー",
       "sceneEn": "Cafe",
-      "descriptionJa": "カフェ・コーヒー・ベーカリー動画向け。湯気や手元の静かなカットに落ち着きを足したいとき。"
+      "descriptionJa": "カフェ・コーヒー・ベーカリー動画向け。湯気や手元の静かなカットに落ち着きを足したいとき。",
+      "descriptionEn": "Let the quiet details of a cafe or bakery video stand out. Try it with coffee preparation, rising steam and close-ups of baked goods.",
+      "tagsEn": [
+        "cafe",
+        "coffee",
+        "bakery",
+        "cozy",
+        "food video"
+      ],
+      "videoScenesEn": [
+        "Coffee preparation video",
+        "bakery tour",
+        "cafe atmosphere footage"
+      ]
     },
     {
       "id": "BGM-041",
@@ -710,7 +1230,20 @@
       "previewReady": false,
       "sceneJa": "勉強 / 作業 / 集中",
       "sceneEn": "Study · Work · Focus",
-      "descriptionJa": "勉強・作業・集中動画向け。長い尺でも気が散りにくい静かな背景が欲しいとき。"
+      "descriptionJa": "勉強・作業・集中動画向け。長い尺でも気が散りにくい静かな背景が欲しいとき。",
+      "descriptionEn": "Give study and work footage a calm background. Try it for filmed desk scenes, recorded routines and work-with-me videos.",
+      "tagsEn": [
+        "study",
+        "work",
+        "focus",
+        "calm",
+        "desk"
+      ],
+      "videoScenesEn": [
+        "Study session video",
+        "desk routine",
+        "work-with-me footage"
+      ]
     },
     {
       "id": "BGM-042",
@@ -727,7 +1260,20 @@
       "previewReady": false,
       "sceneJa": "コーディング / 開発タイムラプス",
       "sceneEn": "Coding",
-      "descriptionJa": "コーディング・開発タイムラプス向け。作業が進むテンポを保ち、止まって見せたくないとき。"
+      "descriptionJa": "コーディング・開発タイムラプス向け。作業が進むテンポを保ち、止まって見せたくないとき。",
+      "descriptionEn": "Give a development time-lapse a steady sense of progress. Pair it with recorded coding sessions, software-building footage and sequences that show work moving forward.",
+      "tagsEn": [
+        "coding",
+        "development",
+        "technology",
+        "time lapse",
+        "progress"
+      ],
+      "videoScenesEn": [
+        "Coding time-lapse",
+        "developer vlog",
+        "build-progress video"
+      ]
     },
     {
       "id": "BGM-043",
@@ -744,7 +1290,20 @@
       "previewReady": false,
       "sceneJa": "アプリ / UI / オンボーディング説明",
       "sceneEn": "Technology · App Demo",
-      "descriptionJa": "アプリ・UI・オンボーディング動画向け。画面遷移や操作説明を滑らかに見せたいとき。"
+      "descriptionJa": "アプリ・UI・オンボーディング動画向け。画面遷移や操作説明を滑らかに見せたいとき。",
+      "descriptionEn": "Help a sequence of screen changes feel connected. Try it behind onboarding walkthroughs, interface demonstrations and guided app introductions.",
+      "tagsEn": [
+        "app demo",
+        "onboarding",
+        "technology",
+        "interface",
+        "walkthrough"
+      ],
+      "videoScenesEn": [
+        "App onboarding video",
+        "UI walkthrough",
+        "feature tutorial"
+      ]
     },
     {
       "id": "BGM-044",
@@ -761,7 +1320,20 @@
       "previewReady": false,
       "sceneJa": "How-to / クイックTips / 手順解説",
       "sceneEn": "Tutorial · Tips",
-      "descriptionJa": "短いHow-to・Tips・手順動画向け。短時間で情報をテンポよく伝えたいとき。"
+      "descriptionJa": "短いHow-to・Tips・手順動画向け。短時間で情報をテンポよく伝えたいとき。",
+      "descriptionEn": "Make a short tip feel direct and easy to follow. Use it behind quick instructions, compact how-to videos and practical step-by-step edits.",
+      "tagsEn": [
+        "tutorial",
+        "tips",
+        "short video",
+        "how to",
+        "clear"
+      ],
+      "videoScenesEn": [
+        "Quick-tip video",
+        "short instructional edit",
+        "step demonstration"
+      ]
     },
     {
       "id": "BGM-045",
@@ -778,7 +1350,20 @@
       "previewReady": false,
       "sceneJa": "ビフォーアフター / リノベーション",
       "sceneEn": "Before & After · Renovation",
-      "descriptionJa": "ビフォーアフター・リノベーション動画向け。変化を見せる瞬間に分かりやすい盛り上がりを作りたいとき。"
+      "descriptionJa": "ビフォーアフター・リノベーション動画向け。変化を見せる瞬間に分かりやすい盛り上がりを作りたいとき。",
+      "descriptionEn": "Give a before-and-after reveal a clear sense of payoff. Pair it with renovation footage, progress comparisons and the final transformation shot.",
+      "tagsEn": [
+        "before and after",
+        "renovation",
+        "reveal",
+        "transformation",
+        "progress"
+      ],
+      "videoScenesEn": [
+        "Room makeover video",
+        "renovation comparison",
+        "project reveal"
+      ]
     },
     {
       "id": "BGM-046",
@@ -795,7 +1380,20 @@
       "previewReady": false,
       "sceneJa": "上質旅行 / リゾート / ホテル",
       "sceneEn": "Luxury Travel · Hotel",
-      "descriptionJa": "リゾート・ホテル・上質な旅行動画向け。景色や施設へ少し高級感を足したいとき。"
+      "descriptionJa": "リゾート・ホテル・上質な旅行動画向け。景色や施設へ少し高級感を足したいとき。",
+      "descriptionEn": "Present resort views and hospitality details with understated refinement. Use it for travel films where the setting itself should be the highlight.",
+      "tagsEn": [
+        "luxury travel",
+        "hotel",
+        "resort",
+        "refined",
+        "scenic"
+      ],
+      "videoScenesEn": [
+        "Resort overview",
+        "hotel showcase video",
+        "scenic travel film"
+      ]
     },
     {
       "id": "BGM-047",
@@ -812,7 +1410,20 @@
       "previewReady": false,
       "sceneJa": "小さなお店 / 地域ブランド / 店舗紹介",
       "sceneEn": "Small Business · Local Brand",
-      "descriptionJa": "地域ブランド・店舗紹介・小さなお店の動画向け。店や人の物語を丁寧に伝えたいとき。"
+      "descriptionJa": "地域ブランド・店舗紹介・小さなお店の動画向け。店や人の物語を丁寧に伝えたいとき。",
+      "descriptionEn": "Give a local business story room for the people and places behind it. Try it with maker interviews, shop footage and neighborhood profiles.",
+      "tagsEn": [
+        "local brand",
+        "small business",
+        "storytelling",
+        "community",
+        "warm"
+      ],
+      "videoScenesEn": [
+        "Local shop profile",
+        "maker story video",
+        "neighborhood introduction"
+      ]
     },
     {
       "id": "BGM-048",
@@ -829,7 +1440,20 @@
       "previewReady": false,
       "sceneJa": "家族のお祝い / 誕生日 / 節目",
       "sceneEn": "Family · Birthday · Milestone",
-      "descriptionJa": "誕生日・家族のお祝い・節目の動画向け。大切な瞬間を明るくやわらかく祝いたいとき。"
+      "descriptionJa": "誕生日・家族のお祝い・節目の動画向け。大切な瞬間を明るくやわらかく祝いたいとき。",
+      "descriptionEn": "Celebrate personal milestones with a bright but gentle touch. Use it behind birthday recaps, family celebrations and the moments between them.",
+      "tagsEn": [
+        "birthday",
+        "family",
+        "milestone",
+        "celebration",
+        "warm"
+      ],
+      "videoScenesEn": [
+        "Birthday highlight video",
+        "family celebration",
+        "milestone recap"
+      ]
     },
     {
       "id": "BGM-049",
@@ -846,7 +1470,20 @@
       "previewReady": false,
       "sceneJa": "夏 / アウトドア / 明るい旅行",
       "sceneEn": "Summer · Outdoor · Travel",
-      "descriptionJa": "夏・アウトドア・旅行動画向け。日差しや外遊びのカットを爽やかに見せたいとき。"
+      "descriptionJa": "夏・アウトドア・旅行動画向け。日差しや外遊びのカットを爽やかに見せたいとき。",
+      "descriptionEn": "Give outdoor footage a fresh, sunlit feeling. Pair it with summer outings, open-air travel and clips of time spent outside.",
+      "tagsEn": [
+        "summer",
+        "outdoor",
+        "travel",
+        "fresh",
+        "lifestyle"
+      ],
+      "videoScenesEn": [
+        "Summer travel montage",
+        "outdoor outing video",
+        "vacation recap"
+      ]
     },
     {
       "id": "BGM-050",
@@ -863,7 +1500,20 @@
       "previewReady": false,
       "sceneJa": "室内 / 夜ルーティン / 読書 / 落ち着いた生活",
       "sceneEn": "Indoor · Night · Reading · Lifestyle",
-      "descriptionJa": "夜ルーティン・読書・室内Vlog向け。一日の終わりを静かに落ち着かせたいとき。"
+      "descriptionJa": "夜ルーティン・読書・室内Vlog向け。一日の終わりを静かに落ち着かせたいとき。",
+      "descriptionEn": "Let the day wind down at a comfortable pace. Try it behind reading footage, evening routines and quiet indoor lifestyle clips.",
+      "tagsEn": [
+        "evening",
+        "reading",
+        "cozy",
+        "indoor",
+        "calm"
+      ],
+      "videoScenesEn": [
+        "Evening routine vlog",
+        "reading montage",
+        "quiet indoor video"
+      ]
     },
     {
       "id": "BGM-051",
@@ -880,7 +1530,20 @@
       "previewReady": false,
       "sceneJa": "ショート動画 / Reels / 商品編集 / テンポの速いカット割り",
       "sceneEn": "Shorts · Product · Fast Edit",
-      "descriptionJa": "Reels・Shorts・商品編集向け。短いカットを連続させ、スピード感を出したいとき。"
+      "descriptionJa": "Reels・Shorts・商品編集向け。短いカットを連続させ、スピード感を出したいとき。",
+      "descriptionEn": "Bring a sense of speed to a sequence of short cuts. Try it for product edits, vertical videos and brisk visual transitions.",
+      "tagsEn": [
+        "short video",
+        "fast edit",
+        "product video",
+        "reels",
+        "rhythm"
+      ],
+      "videoScenesEn": [
+        "Vertical product video",
+        "quick-cut montage",
+        "short-form showcase"
+      ]
     },
     {
       "id": "BGM-052",
@@ -897,7 +1560,20 @@
       "previewReady": false,
       "sceneJa": "瞑想 / 呼吸 / スパ / ウェルネス / 静かなライフスタイル",
       "sceneEn": "Meditation · Wellness · Lifestyle",
-      "descriptionJa": "瞑想・スパ・ウェルネス動画向け。呼吸や余白を主役にして静かな空気を保ちたいとき。"
+      "descriptionJa": "瞑想・スパ・ウェルネス動画向け。呼吸や余白を主役にして静かな空気を保ちたいとき。",
+      "descriptionEn": "Leave space around slow, quiet visuals. Pair it with meditation footage, spa scenes and wellness videos where stillness matters.",
+      "tagsEn": [
+        "meditation",
+        "wellness",
+        "spa",
+        "stillness",
+        "calm"
+      ],
+      "videoScenesEn": [
+        "Meditation video",
+        "spa atmosphere footage",
+        "slow wellness montage"
+      ]
     },
     {
       "id": "BGM-053",
@@ -914,7 +1590,20 @@
       "previewReady": false,
       "sceneJa": "ドキュメンタリー / インタビュー / 舞台裏 / ブランドストーリー",
       "sceneEn": "Documentary · Interview · Behind the Scenes · Brand Story",
-      "descriptionJa": "ドキュメンタリー・インタビュー・舞台裏向け。話す人の声と感情を邪魔せず物語をつなぎたいとき。"
+      "descriptionJa": "ドキュメンタリー・インタビュー・舞台裏向け。話す人の声と感情を邪魔せず物語をつなぎたいとき。",
+      "descriptionEn": "Give a personal story room to unfold without crowding the speaker. Try it behind documentary scenes, interviews and behind-the-scenes footage.",
+      "tagsEn": [
+        "documentary",
+        "interview",
+        "storytelling",
+        "behind the scenes",
+        "subtle"
+      ],
+      "videoScenesEn": [
+        "Documentary interview",
+        "maker story",
+        "behind-the-scenes video"
+      ]
     },
     {
       "id": "BGM-054",
@@ -931,7 +1620,20 @@
       "previewReady": false,
       "sceneJa": "ショートストーリー / 物語の転換 / 展開前の溜め",
       "sceneEn": "Story",
-      "descriptionJa": "ショートストーリー・物語の転換向け。答えを見せる直前に静かな緊張を作りたいとき。"
+      "descriptionJa": "ショートストーリー・物語の転換向け。答えを見せる直前に静かな緊張を作りたいとき。",
+      "descriptionEn": "Hold a little suspense before the next scene reveals the answer. Use it for story transitions, pauses before a discovery and short narrative edits.",
+      "tagsEn": [
+        "storytelling",
+        "suspense",
+        "tension",
+        "transition",
+        "short film"
+      ],
+      "videoScenesEn": [
+        "Short-film transition",
+        "pre-reveal scene",
+        "narrative turning point"
+      ]
     },
     {
       "id": "BGM-055",
@@ -948,7 +1650,20 @@
       "previewReady": false,
       "sceneJa": "スポーツ / ガレージ / DIY / 屋外アクション / 力強いブランド動画",
       "sceneEn": "Sports · Automotive · DIY · Outdoor",
-      "descriptionJa": "スポーツ・DIY・屋外アクション・ブランド動画向け。強い動きを荒くせず、芯のある勢いで見せたいとき。"
+      "descriptionJa": "スポーツ・DIY・屋外アクション・ブランド動画向け。強い動きを荒くせず、芯のある勢いで見せたいとき。",
+      "descriptionEn": "Give strong movement a focused sense of momentum rather than a rough edge. Pair it with outdoor action, garage projects and sports footage.",
+      "tagsEn": [
+        "sports",
+        "outdoor",
+        "automotive",
+        "diy",
+        "bold"
+      ],
+      "videoScenesEn": [
+        "Outdoor action montage",
+        "garage project video",
+        "sports recap"
+      ]
     },
     {
       "id": "BGM-056",
@@ -965,7 +1680,20 @@
       "previewReady": false,
       "sceneJa": "ファッション / モーショングラフィックス / 現代的な商品映像 / ブランドintro",
       "sceneEn": "Fashion · Motion Graphics · Product · Brand Intro",
-      "descriptionJa": "ファッション・モーショングラフィックス・商品映像向け。画面転換を現代的で滑らかに見せたいとき。"
+      "descriptionJa": "ファッション・モーショングラフィックス・商品映像向け。画面転換を現代的で滑らかに見せたいとき。",
+      "descriptionEn": "Give visual transitions a sleek, contemporary setting. Try it with fashion sequences, motion graphics and modern product footage.",
+      "tagsEn": [
+        "motion graphics",
+        "modern",
+        "fashion",
+        "product video",
+        "transition"
+      ],
+      "videoScenesEn": [
+        "Motion-graphics sequence",
+        "fashion montage",
+        "brand introduction video"
+      ]
     },
     {
       "id": "BGM-057",
@@ -982,7 +1710,20 @@
       "previewReady": false,
       "sceneJa": "教育 / コミュニティ / 前向きな発表 / ブランド告知",
       "sceneEn": "Education · Community · Announcement · Brand",
-      "descriptionJa": "教育・コミュニティ・発表・ブランド告知向け。締めに前向きな余韻と希望を残したいとき。"
+      "descriptionJa": "教育・コミュニティ・発表・ブランド告知向け。締めに前向きな余韻と希望を残したいとき。",
+      "descriptionEn": "End an encouraging message with a sense of possibility. Use it behind education recaps, community stories and positive announcements.",
+      "tagsEn": [
+        "hopeful",
+        "community",
+        "education",
+        "announcement",
+        "uplifting"
+      ],
+      "videoScenesEn": [
+        "Community recap",
+        "educational highlight video",
+        "positive announcement"
+      ]
     },
     {
       "id": "BGM-058",
@@ -999,7 +1740,20 @@
       "previewReady": false,
       "sceneJa": "プレゼン / 教育動画 / サービス説明",
       "sceneEn": "Presentation · Education · Business",
-      "descriptionJa": "プレゼン・教育・サービス説明動画向け。情報を主役にしたまま、一定のリズムを保ちたいとき。"
+      "descriptionJa": "プレゼン・教育・サービス説明動画向け。情報を主役にしたまま、一定のリズムを保ちたいとき。",
+      "descriptionEn": "Keep a presentation centered on its information while maintaining a sense of continuity. Try it in recorded service explanations, video lessons and slide-based videos.",
+      "tagsEn": [
+        "presentation video",
+        "education",
+        "business",
+        "explainer",
+        "clear"
+      ],
+      "videoScenesEn": [
+        "Recorded slide walkthrough",
+        "service explanation video",
+        "recorded educational presentation"
+      ]
     },
     {
       "id": "BGM-059",
@@ -1016,7 +1770,20 @@
       "previewReady": false,
       "sceneJa": "キッズ学習 / 工作 / 家族向けチュートリアル",
       "sceneEn": "Kids · Craft · Family",
-      "descriptionJa": "キッズ学習・工作・家族向けチュートリアル向け。発見や作業の瞬間を明るくやさしく見せたいとき。"
+      "descriptionJa": "キッズ学習・工作・家族向けチュートリアル向け。発見や作業の瞬間を明るくやさしく見せたいとき。",
+      "descriptionEn": "Make small discoveries and hands-on projects feel welcoming and fun. Pair it with family-friendly craft demonstrations and learning videos.",
+      "tagsEn": [
+        "kids learning",
+        "craft",
+        "family",
+        "tutorial",
+        "playful"
+      ],
+      "videoScenesEn": [
+        "Craft tutorial",
+        "learning activity video",
+        "family project recap"
+      ]
     },
     {
       "id": "BGM-060",
@@ -1033,7 +1800,20 @@
       "previewReady": false,
       "sceneJa": "夜の街歩き / アーバン旅行 / 夜のライフスタイル / 街並み映像",
       "sceneEn": "Urban · Urban Travel · Night",
-      "descriptionJa": "夜の街歩き・アーバン旅行・夜景動画向け。街の光や余韻を静かに長く残したいとき。"
+      "descriptionJa": "夜の街歩き・アーバン旅行・夜景動画向け。街の光や余韻を静かに長く残したいとき。",
+      "descriptionEn": "Let night-time city footage keep its quiet afterglow. Pair it with street lights, evening walks and urban travel scenes that invite a slower look.",
+      "tagsEn": [
+        "night",
+        "urban",
+        "city walk",
+        "travel",
+        "atmosphere"
+      ],
+      "videoScenesEn": [
+        "Night-walk video",
+        "evening city montage",
+        "urban travel recap"
+      ]
     }
   ]
 }

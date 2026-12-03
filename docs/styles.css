@@ -847,3 +847,14 @@ button,input{font:inherit}
   .world-district-badge span{font-size:7px}
 }
 
+
+
+/* PDCA-2009: bilingual jukebox copy controls */
+.scene-browser-tools{display:flex;align-items:end;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+.track-language-toggle{display:grid;gap:6px;font-size:9px;font-weight:800}
+.track-language-toggle select{min-height:42px;min-width:112px;padding:8px 10px;border:2px solid #433745;background:#fff9df;color:#2e2730;font:inherit}
+.track-language-toggle select:focus{outline:3px solid var(--yellow);outline-offset:2px}
+.music-v6 .track-choice .track-tags{display:block;margin-top:5px;font-family:"DotGothic16",monospace;font-size:8px;line-height:1.45;color:#795b57}
+.music-v6 .track-choice .track-tags[hidden]{display:none}
+@media(max-width:900px){.scene-browser-tools{justify-content:flex-start}}
+@media(max-width:520px){.scene-browser-tools{display:grid;grid-template-columns:1fr 1fr;align-items:end}.track-language-toggle select{min-width:0;width:100%}.scene-browser-v6 .track-search input{min-width:0;width:100%}}

@@ -17,6 +17,7 @@
     const audio=page.querySelector("[data-audio]");
     const selector=page.querySelector("[data-track-selector]");
     const search=page.querySelector("[data-track-search]");
+    const languageSelect=page.querySelector("[data-track-language]");
     const number=page.querySelector("[data-track-number]");
     const title=page.querySelector("[data-track-title]");
     const useCase=page.querySelector("[data-track-usecase]");
@@ -28,10 +29,21 @@
     const disc=page.querySelector("[data-record-disc]");
     const play=page.querySelector("[data-play]");
     let tracks=[],filtered=[],currentIndex=0,loadedId=null;
+    let displayLanguage=languageSelect?.value==="en"?"en":"ja";
 
     const current=()=>filtered[currentIndex]||tracks[0];
 
     function setStatus(msg){status.textContent=msg}
+    function copyFor(track){
+      const english=displayLanguage==="en";
+      const scenes=Array.isArray(track.videoScenesEn)?track.videoScenesEn:[];
+      return {
+        playerScene:english?(scenes[0]||track.sceneEn||track.sceneJa||track.useCase):(track.sceneJa||track.sceneEn||track.useCase),
+        cardScene:english?(scenes.join(" · ")||track.sceneEn||track.sceneJa||""):(track.sceneJa||track.sceneEn||""),
+        description:english?(track.descriptionEn||track.descriptionJa||track.moment||""):(track.descriptionJa||track.moment||""),
+        tags:english?(Array.isArray(track.tagsEn)?track.tagsEn:[]).join(" · "):""
+      };
+    }
     function updateButtons(){
       selector.querySelectorAll(".track-choice").forEach(btn=>btn.classList.toggle("active",btn.dataset.id===current()?.id));
     }
@@ -40,8 +52,9 @@
       if(idx>=0) currentIndex=idx;
       number.textContent=track.number;
       title.textContent=track.title;
-      useCase.textContent=track.sceneEn||track.sceneJa||track.useCase;
-      moment.textContent=track.moment;
+      const copy=copyFor(track);
+      useCase.textContent=copy.playerScene;
+      moment.textContent=copy.description;
       purchase.href=track.purchaseUrl;
       purchase.setAttribute("aria-label",`${track.title}を¥200で購入`);
       progress.max=track.sampleSeconds||20;progress.value=0;
@@ -56,11 +69,15 @@
       filtered.forEach(track=>{
         const b=document.createElement("button");
         b.type="button";b.className="track-choice";b.dataset.id=track.id;
-        b.innerHTML=`<span class="n">${track.number}</span><strong></strong><small class="track-scene"></small><p class="track-description"></p>`;
+        b.innerHTML=`<span class="n">${track.number}</span><strong></strong><small class="track-scene"></small><p class="track-description"></p><small class="track-tags" aria-label="English tags"></small>`;
         b.classList.toggle("preview-ready",!!track.previewReady);
         b.querySelector("strong").textContent=track.title;
-        b.querySelector(".track-scene").textContent="BEST FOR · "+(track.sceneEn||track.sceneJa||"");
-        b.querySelector(".track-description").textContent=track.descriptionJa||track.moment||"";
+        const copy=copyFor(track);
+        b.querySelector(".track-scene").textContent="BEST FOR · "+copy.cardScene;
+        b.querySelector(".track-description").textContent=copy.description;
+        const tags=b.querySelector(".track-tags");
+        tags.textContent=copy.tags;
+        tags.hidden=!copy.tags;
         b.addEventListener("click",()=>selectByTrack(track));
         selector.appendChild(b);
       });
@@ -100,9 +117,21 @@
     play.addEventListener("click",togglePlay);
     search.addEventListener("input",()=>{
       const q=search.value.trim().toLowerCase();
-      filtered=!q?tracks:tracks.filter(t=>[t.id,t.title,t.useCase,t.sceneJa,t.sceneEn,t.descriptionJa,t.moment].join(" ").toLowerCase().includes(q));
+      filtered=!q?tracks:tracks.filter(t=>[
+        t.id,t.title,t.useCase,t.sceneJa,t.sceneEn,t.descriptionJa,t.descriptionEn,t.moment,
+        ...(t.tagsEn||[]),...(t.videoScenesEn||[])
+      ].join(" ").toLowerCase().includes(q));
       currentIndex=0;render();
     });
+    if(languageSelect){
+      languageSelect.addEventListener("change",()=>{
+        displayLanguage=languageSelect.value==="en"?"en":"ja";
+        const selectedId=current()?.id;
+        currentIndex=filtered.findIndex(t=>t.id===selectedId);
+        if(currentIndex<0)currentIndex=0;
+        render();
+      });
+    }
     audio.addEventListener("timeupdate",()=>{
       const max=current()?.sampleSeconds||20;
       progress.value=Math.min(audio.currentTime,max);
