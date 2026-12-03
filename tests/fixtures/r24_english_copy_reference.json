@@ -1,0 +1,973 @@
+{
+  "source": "R24_Integrated_Review",
+  "spreadsheetId": "166E0kxtXdgqHvKmobHDc7B_2WVhIJPAWE7htqpkEI8U",
+  "sheet": "R24_Integrated_Review",
+  "range": "A1:AW61",
+  "columns": {
+    "descriptionEn": "English listing description (R12)",
+    "tagsEn": "Tags (R12)",
+    "videoScenesEn": "Video scenes (R12)"
+  },
+  "records": [
+    {
+      "id": "BGM-001",
+      "descriptionEn": "Give the first frame a fresh, optimistic feel. A natural choice for opening a morning vlog, a recipe video or the start of a journey.",
+      "tagsEn": [
+        "bright",
+        "morning",
+        "vlog",
+        "food video",
+        "travel"
+      ],
+      "videoScenesEn": [
+        "Morning vlog opening",
+        "breakfast preparation",
+        "travel departure montage"
+      ]
+    },
+    {
+      "id": "BGM-002",
+      "descriptionEn": "Keep everyday moments feeling sunny from the first shot to the last. Try it behind casual routines, travel highlights or a product walkthrough.",
+      "tagsEn": [
+        "upbeat",
+        "daily life",
+        "vlog",
+        "travel",
+        "product video"
+      ],
+      "videoScenesEn": [
+        "Day-in-the-life edit",
+        "travel recap",
+        "product walkthrough"
+      ]
+    },
+    {
+      "id": "BGM-003",
+      "descriptionEn": "Bring an easy sense of movement to everyday footage. Use it to connect walking shots, cooking sequences and lifestyle transitions without making the edit feel rushed.",
+      "tagsEn": [
+        "light",
+        "easygoing",
+        "lifestyle",
+        "travel vlog",
+        "food video"
+      ],
+      "videoScenesEn": [
+        "Travel transitions",
+        "kitchen montage",
+        "lifestyle recap"
+      ]
+    },
+    {
+      "id": "BGM-004",
+      "descriptionEn": "Set a fresh backdrop for the work happening at the counter. Leave room for chopping sounds, hands in motion and the details of a recipe.",
+      "tagsEn": [
+        "fresh",
+        "recipe",
+        "cooking",
+        "food video",
+        "kitchen"
+      ],
+      "videoScenesEn": [
+        "Ingredient preparation",
+        "recipe demonstration",
+        "plating close-ups"
+      ]
+    },
+    {
+      "id": "BGM-005",
+      "descriptionEn": "Frame the excitement of setting out on a new trip. Use it for departure shots, roadside views and transitions between destinations.",
+      "tagsEn": [
+        "optimistic",
+        "road trip",
+        "travel",
+        "vlog",
+        "departure"
+      ],
+      "videoScenesEn": [
+        "Road-trip opening",
+        "moving landscape montage",
+        "destination transitions"
+      ]
+    },
+    {
+      "id": "BGM-006",
+      "descriptionEn": "Give cafe footage and product close-ups an inviting, unhurried feel. Pair it with small details that deserve a little breathing room.",
+      "tagsEn": [
+        "cozy",
+        "cafe",
+        "lifestyle",
+        "product video",
+        "relaxed"
+      ],
+      "videoScenesEn": [
+        "Cafe tour video",
+        "tabletop product footage",
+        "slow lifestyle montage"
+      ]
+    },
+    {
+      "id": "BGM-007",
+      "descriptionEn": "Keep the explanation at the center of the edit. A practical choice for narrated demonstrations, educational videos and clear step-by-step visuals.",
+      "tagsEn": [
+        "clear",
+        "explainer",
+        "education",
+        "voiceover",
+        "tutorial"
+      ],
+      "videoScenesEn": [
+        "Narrated lesson",
+        "screen demonstration",
+        "instructional overview"
+      ]
+    },
+    {
+      "id": "BGM-008",
+      "descriptionEn": "Give a company introduction a friendly, professional tone without making it feel overly formal. Try it in a service-overview video or a recorded presentation.",
+      "tagsEn": [
+        "professional",
+        "light",
+        "business",
+        "presentation video",
+        "company profile"
+      ],
+      "videoScenesEn": [
+        "Company profile video",
+        "service explainer video",
+        "recorded presentation opening"
+      ]
+    },
+    {
+      "id": "BGM-009",
+      "descriptionEn": "Give a city walk a sense of easy forward movement. Pair it with street scenes, sightseeing clips and transitions between places.",
+      "tagsEn": [
+        "urban",
+        "travel",
+        "walking",
+        "city vlog",
+        "light"
+      ],
+      "videoScenesEn": [
+        "Street-walk montage",
+        "sightseeing recap",
+        "travel route edit"
+      ]
+    },
+    {
+      "id": "BGM-010",
+      "descriptionEn": "Put the product or screen at the center of the frame while giving the edit a clear sense of rhythm. Suitable for feature introductions and app walkthroughs.",
+      "tagsEn": [
+        "product video",
+        "app demo",
+        "presentation",
+        "rhythmic",
+        "showcase"
+      ],
+      "videoScenesEn": [
+        "Feature walkthrough",
+        "product close-ups",
+        "app demonstration"
+      ]
+    },
+    {
+      "id": "BGM-011",
+      "descriptionEn": "Give ordinary family moments the warmth of a memory worth keeping. Pair it with everyday outings, shared routines and home-video recaps.",
+      "tagsEn": [
+        "warm",
+        "family",
+        "memories",
+        "lifestyle",
+        "vlog"
+      ],
+      "videoScenesEn": [
+        "Family outing recap",
+        "home video montage",
+        "daily-life vlog"
+      ]
+    },
+    {
+      "id": "BGM-012",
+      "descriptionEn": "Give a sequence of morning tasks a comfortable sense of continuity. Use it to connect getting ready, making breakfast and stepping into the day.",
+      "tagsEn": [
+        "morning",
+        "routine",
+        "lifestyle",
+        "vlog",
+        "gentle"
+      ],
+      "videoScenesEn": [
+        "Morning routine edit",
+        "breakfast sequence",
+        "get-ready montage"
+      ]
+    },
+    {
+      "id": "BGM-013",
+      "descriptionEn": "Keep technology explanations moving without pulling attention away from the interface. Try it behind software walkthroughs and screen-recorded tutorials.",
+      "tagsEn": [
+        "technology",
+        "software",
+        "screen recording",
+        "app demo",
+        "explainer"
+      ],
+      "videoScenesEn": [
+        "SaaS walkthrough",
+        "software tutorial",
+        "feature explanation"
+      ]
+    },
+    {
+      "id": "BGM-014",
+      "descriptionEn": "Highlight the care that goes into handmade objects. Give close-ups of tools, materials and finished pieces a friendly, approachable setting.",
+      "tagsEn": [
+        "craft",
+        "handmade",
+        "small business",
+        "warm",
+        "product video"
+      ],
+      "videoScenesEn": [
+        "Maker profile",
+        "craft process video",
+        "shop introduction video"
+      ]
+    },
+    {
+      "id": "BGM-015",
+      "descriptionEn": "Bring a cheerful feel to quick kitchen edits and recipe steps. Use it when a preparation montage needs to feel lively rather than hurried.",
+      "tagsEn": [
+        "cooking",
+        "recipe",
+        "cheerful",
+        "food video",
+        "process"
+      ],
+      "videoScenesEn": [
+        "Recipe time-lapse",
+        "quick prep montage",
+        "cooking tutorial"
+      ]
+    },
+    {
+      "id": "BGM-016",
+      "descriptionEn": "Give a longer lesson a gentle backdrop so the viewer can stay with the explanation. Try it for how-to videos, recorded lessons and extended video walkthroughs.",
+      "tagsEn": [
+        "gentle",
+        "tutorial",
+        "education",
+        "explainer",
+        "voiceover"
+      ],
+      "videoScenesEn": [
+        "Long-form tutorial",
+        "recorded lesson",
+        "guided walkthrough"
+      ]
+    },
+    {
+      "id": "BGM-017",
+      "descriptionEn": "Let quiet scenes feel hopeful rather than lonely. A fitting editorial choice for reflective travel footage, scenic views and slower vlogs.",
+      "tagsEn": [
+        "calm",
+        "hopeful",
+        "travel",
+        "landscape",
+        "vlog"
+      ],
+      "videoScenesEn": [
+        "Quiet landscape montage",
+        "reflective travel vlog",
+        "slow scenic edit"
+      ]
+    },
+    {
+      "id": "BGM-018",
+      "descriptionEn": "Give outfits, accessories and everyday details a light, friendly presentation. Use it for wardrobe edits and approachable lifestyle footage.",
+      "tagsEn": [
+        "lifestyle",
+        "fashion",
+        "light",
+        "friendly",
+        "accessories"
+      ],
+      "videoScenesEn": [
+        "Outfit montage",
+        "accessory close-ups",
+        "lifestyle video"
+      ]
+    },
+    {
+      "id": "BGM-019",
+      "descriptionEn": "Mark a small win without turning it into a grand spectacle. Try it for launch recaps, milestone updates or a modest celebration on screen.",
+      "tagsEn": [
+        "celebration",
+        "announcement",
+        "launch",
+        "positive",
+        "milestone"
+      ],
+      "videoScenesEn": [
+        "Project announcement",
+        "milestone recap",
+        "launch reveal"
+      ]
+    },
+    {
+      "id": "BGM-020",
+      "descriptionEn": "Give long shots of work or study a quiet sense of continuity. Try it behind filmed desk routines, recorded coding sessions and productivity footage.",
+      "tagsEn": [
+        "work",
+        "study",
+        "coding",
+        "calm",
+        "productivity"
+      ],
+      "videoScenesEn": [
+        "Study vlog",
+        "desk-work montage",
+        "coding session video"
+      ]
+    },
+    {
+      "id": "BGM-021",
+      "descriptionEn": "Make room for the space itself in a property video. Pair it with clean interior shots, room-to-room transitions and views of the layout.",
+      "tagsEn": [
+        "real estate",
+        "interior",
+        "property tour",
+        "clean",
+        "architecture"
+      ],
+      "videoScenesEn": [
+        "Room walkthrough",
+        "property overview",
+        "interior showcase"
+      ]
+    },
+    {
+      "id": "BGM-022",
+      "descriptionEn": "Present a stay with a measured, refined mood. Let guest-room details, views and hospitality footage carry the story.",
+      "tagsEn": [
+        "hotel",
+        "travel",
+        "refined",
+        "hospitality",
+        "interior"
+      ],
+      "videoScenesEn": [
+        "Hotel room tour",
+        "accommodation overview",
+        "travel stay recap"
+      ]
+    },
+    {
+      "id": "BGM-023",
+      "descriptionEn": "Give skincare and beauty close-ups a fresh, soft presentation. Let the texture of the products and the details of the routine remain the focus.",
+      "tagsEn": [
+        "beauty",
+        "skincare",
+        "clean",
+        "soft",
+        "cosmetics"
+      ],
+      "videoScenesEn": [
+        "Skincare routine video",
+        "texture close-ups",
+        "cosmetics showcase"
+      ]
+    },
+    {
+      "id": "BGM-024",
+      "descriptionEn": "Add a sense of forward motion to footage of people in action. Use it for workout edits, fitness routines or active lifestyle sequences.",
+      "tagsEn": [
+        "fitness",
+        "sports",
+        "movement",
+        "energetic",
+        "active lifestyle"
+      ],
+      "videoScenesEn": [
+        "Workout montage",
+        "training recap",
+        "active lifestyle video"
+      ]
+    },
+    {
+      "id": "BGM-025",
+      "descriptionEn": "Leave space for slow movement and measured pacing. Pair it with filmed stretching demonstrations, yoga footage and wellness routine videos.",
+      "tagsEn": [
+        "wellness",
+        "yoga",
+        "stretching",
+        "calm",
+        "slow movement"
+      ],
+      "videoScenesEn": [
+        "Stretching demonstration",
+        "yoga routine video",
+        "wellness montage"
+      ]
+    },
+    {
+      "id": "BGM-026",
+      "descriptionEn": "Keep the conversation in the foreground. Use it as a suggested backdrop for pauses, introductions and transitions in an interview or discussion video.",
+      "tagsEn": [
+        "video podcast",
+        "interview",
+        "conversation",
+        "voiceover",
+        "subtle"
+      ],
+      "videoScenesEn": [
+        "Video podcast introduction",
+        "interview transition",
+        "discussion recap"
+      ]
+    },
+    {
+      "id": "BGM-027",
+      "descriptionEn": "Give a recorded gaming video a playful feel from its opening scene. Try it behind gameplay highlights, edited chat recaps and lighthearted transitions.",
+      "tagsEn": [
+        "gaming",
+        "playful",
+        "recorded stream highlights",
+        "video intro",
+        "casual"
+      ],
+      "videoScenesEn": [
+        "Recorded gameplay highlights",
+        "edited gaming video intro",
+        "recorded chat recap"
+      ]
+    },
+    {
+      "id": "BGM-028",
+      "descriptionEn": "Bring a little extra charm to small gestures and expressive pet close-ups. A cheerful choice for family footage and everyday animal moments.",
+      "tagsEn": [
+        "pets",
+        "family",
+        "playful",
+        "cheerful",
+        "lifestyle"
+      ],
+      "videoScenesEn": [
+        "Pet montage",
+        "family vlog",
+        "animal close-ups"
+      ]
+    },
+    {
+      "id": "BGM-029",
+      "descriptionEn": "Show the satisfaction of a project taking shape. Pair it with renovation progress, hands-on tasks and step-by-step DIY footage.",
+      "tagsEn": [
+        "diy",
+        "renovation",
+        "craft",
+        "process",
+        "progress"
+      ],
+      "videoScenesEn": [
+        "DIY process video",
+        "renovation recap",
+        "project milestone montage"
+      ]
+    },
+    {
+      "id": "BGM-030",
+      "descriptionEn": "Give a construction sequence a purposeful sense of progress. Use it for architecture footage, site time-lapses and edits that follow work through its stages.",
+      "tagsEn": [
+        "construction",
+        "architecture",
+        "time lapse",
+        "progress",
+        "purposeful"
+      ],
+      "videoScenesEn": [
+        "Construction time-lapse",
+        "site progress video",
+        "architecture showcase"
+      ]
+    },
+    {
+      "id": "BGM-031",
+      "descriptionEn": "Give exterior details, cabin views and driving footage a polished presentation. Use it when the vehicle should remain the focus of the edit.",
+      "tagsEn": [
+        "automotive",
+        "car video",
+        "polished",
+        "detail shots",
+        "showcase"
+      ],
+      "videoScenesEn": [
+        "Vehicle walkthrough",
+        "interior detail reel",
+        "driving montage"
+      ]
+    },
+    {
+      "id": "BGM-032",
+      "descriptionEn": "Build a little anticipation around the moment a package opens. Try it for first impressions, product reviews and reveal sequences.",
+      "tagsEn": [
+        "unboxing",
+        "product review",
+        "reveal",
+        "bright",
+        "anticipation"
+      ],
+      "videoScenesEn": [
+        "Unboxing video",
+        "first-impression recap",
+        "product reveal"
+      ]
+    },
+    {
+      "id": "BGM-033",
+      "descriptionEn": "Give outfit changes and lookbook transitions a modern, city-inspired feel. Pair it with clean wardrobe shots and styling details.",
+      "tagsEn": [
+        "fashion",
+        "lookbook",
+        "modern",
+        "urban",
+        "style"
+      ],
+      "videoScenesEn": [
+        "Lookbook edit",
+        "outfit transitions",
+        "fashion detail video"
+      ]
+    },
+    {
+      "id": "BGM-034",
+      "descriptionEn": "Give business and finance explanations a composed setting. Use it in videos with charts, slides and narrated analyses where the information needs to lead.",
+      "tagsEn": [
+        "business",
+        "finance",
+        "explainer",
+        "presentation",
+        "composed"
+      ],
+      "videoScenesEn": [
+        "Financial explainer",
+        "chart walkthrough",
+        "business presentation"
+      ]
+    },
+    {
+      "id": "BGM-035",
+      "descriptionEn": "Give a clinic or wellness explainer a calm, approachable setting. Keep the spoken information and practical details at the center of the video.",
+      "tagsEn": [
+        "medical explainer",
+        "wellness",
+        "calm",
+        "voiceover",
+        "education"
+      ],
+      "videoScenesEn": [
+        "Clinic information video",
+        "wellness overview",
+        "narrated care explanation"
+      ]
+    },
+    {
+      "id": "BGM-036",
+      "descriptionEn": "Give wide views a sense of openness. Try it with landscape shots, aerial footage and scenic transitions that invite the viewer to look outward.",
+      "tagsEn": [
+        "nature",
+        "landscape",
+        "aerial",
+        "open",
+        "scenic"
+      ],
+      "videoScenesEn": [
+        "Landscape montage",
+        "drone footage edit",
+        "nature travel video"
+      ]
+    },
+    {
+      "id": "BGM-037",
+      "descriptionEn": "Give meaningful moments a warm setting that leaves space for the emotion of the footage. Try it for wedding recaps, family events and memory films.",
+      "tagsEn": [
+        "wedding",
+        "family",
+        "memories",
+        "warm",
+        "reflection"
+      ],
+      "videoScenesEn": [
+        "Wedding highlight video",
+        "family event recap",
+        "memory montage"
+      ]
+    },
+    {
+      "id": "BGM-038",
+      "descriptionEn": "Finish an event recap with an uplifting feeling. Use it behind showcase footage, highlights and final shots of a shared achievement.",
+      "tagsEn": [
+        "event",
+        "showcase",
+        "uplifting",
+        "recap",
+        "celebration"
+      ],
+      "videoScenesEn": [
+        "Event highlight edit",
+        "showcase video",
+        "achievement recap"
+      ]
+    },
+    {
+      "id": "BGM-039",
+      "descriptionEn": "Frame food and restaurant details with a welcoming mood. Pair it with plated dishes, menu introductions and footage of a meal coming together.",
+      "tagsEn": [
+        "restaurant",
+        "food video",
+        "menu",
+        "warm",
+        "dining"
+      ],
+      "videoScenesEn": [
+        "Restaurant introduction video",
+        "menu showcase",
+        "plating footage"
+      ]
+    },
+    {
+      "id": "BGM-040",
+      "descriptionEn": "Let the quiet details of a cafe or bakery video stand out. Try it with coffee preparation, rising steam and close-ups of baked goods.",
+      "tagsEn": [
+        "cafe",
+        "coffee",
+        "bakery",
+        "cozy",
+        "food video"
+      ],
+      "videoScenesEn": [
+        "Coffee preparation video",
+        "bakery tour",
+        "cafe atmosphere footage"
+      ]
+    },
+    {
+      "id": "BGM-041",
+      "descriptionEn": "Give study and work footage a calm background. Try it for filmed desk scenes, recorded routines and work-with-me videos.",
+      "tagsEn": [
+        "study",
+        "work",
+        "focus",
+        "calm",
+        "desk"
+      ],
+      "videoScenesEn": [
+        "Study session video",
+        "desk routine",
+        "work-with-me footage"
+      ]
+    },
+    {
+      "id": "BGM-042",
+      "descriptionEn": "Give a development time-lapse a steady sense of progress. Pair it with recorded coding sessions, software-building footage and sequences that show work moving forward.",
+      "tagsEn": [
+        "coding",
+        "development",
+        "technology",
+        "time lapse",
+        "progress"
+      ],
+      "videoScenesEn": [
+        "Coding time-lapse",
+        "developer vlog",
+        "build-progress video"
+      ]
+    },
+    {
+      "id": "BGM-043",
+      "descriptionEn": "Help a sequence of screen changes feel connected. Try it behind onboarding walkthroughs, interface demonstrations and guided app introductions.",
+      "tagsEn": [
+        "app demo",
+        "onboarding",
+        "technology",
+        "interface",
+        "walkthrough"
+      ],
+      "videoScenesEn": [
+        "App onboarding video",
+        "UI walkthrough",
+        "feature tutorial"
+      ]
+    },
+    {
+      "id": "BGM-044",
+      "descriptionEn": "Make a short tip feel direct and easy to follow. Use it behind quick instructions, compact how-to videos and practical step-by-step edits.",
+      "tagsEn": [
+        "tutorial",
+        "tips",
+        "short video",
+        "how to",
+        "clear"
+      ],
+      "videoScenesEn": [
+        "Quick-tip video",
+        "short instructional edit",
+        "step demonstration"
+      ]
+    },
+    {
+      "id": "BGM-045",
+      "descriptionEn": "Give a before-and-after reveal a clear sense of payoff. Pair it with renovation footage, progress comparisons and the final transformation shot.",
+      "tagsEn": [
+        "before and after",
+        "renovation",
+        "reveal",
+        "transformation",
+        "progress"
+      ],
+      "videoScenesEn": [
+        "Room makeover video",
+        "renovation comparison",
+        "project reveal"
+      ]
+    },
+    {
+      "id": "BGM-046",
+      "descriptionEn": "Present resort views and hospitality details with understated refinement. Use it for travel films where the setting itself should be the highlight.",
+      "tagsEn": [
+        "luxury travel",
+        "hotel",
+        "resort",
+        "refined",
+        "scenic"
+      ],
+      "videoScenesEn": [
+        "Resort overview",
+        "hotel showcase video",
+        "scenic travel film"
+      ]
+    },
+    {
+      "id": "BGM-047",
+      "descriptionEn": "Give a local business story room for the people and places behind it. Try it with maker interviews, shop footage and neighborhood profiles.",
+      "tagsEn": [
+        "local brand",
+        "small business",
+        "storytelling",
+        "community",
+        "warm"
+      ],
+      "videoScenesEn": [
+        "Local shop profile",
+        "maker story video",
+        "neighborhood introduction"
+      ]
+    },
+    {
+      "id": "BGM-048",
+      "descriptionEn": "Celebrate personal milestones with a bright but gentle touch. Use it behind birthday recaps, family celebrations and the moments between them.",
+      "tagsEn": [
+        "birthday",
+        "family",
+        "milestone",
+        "celebration",
+        "warm"
+      ],
+      "videoScenesEn": [
+        "Birthday highlight video",
+        "family celebration",
+        "milestone recap"
+      ]
+    },
+    {
+      "id": "BGM-049",
+      "descriptionEn": "Give outdoor footage a fresh, sunlit feeling. Pair it with summer outings, open-air travel and clips of time spent outside.",
+      "tagsEn": [
+        "summer",
+        "outdoor",
+        "travel",
+        "fresh",
+        "lifestyle"
+      ],
+      "videoScenesEn": [
+        "Summer travel montage",
+        "outdoor outing video",
+        "vacation recap"
+      ]
+    },
+    {
+      "id": "BGM-050",
+      "descriptionEn": "Let the day wind down at a comfortable pace. Try it behind reading footage, evening routines and quiet indoor lifestyle clips.",
+      "tagsEn": [
+        "evening",
+        "reading",
+        "cozy",
+        "indoor",
+        "calm"
+      ],
+      "videoScenesEn": [
+        "Evening routine vlog",
+        "reading montage",
+        "quiet indoor video"
+      ]
+    },
+    {
+      "id": "BGM-051",
+      "descriptionEn": "Bring a sense of speed to a sequence of short cuts. Try it for product edits, vertical videos and brisk visual transitions.",
+      "tagsEn": [
+        "short video",
+        "fast edit",
+        "product video",
+        "reels",
+        "rhythm"
+      ],
+      "videoScenesEn": [
+        "Vertical product video",
+        "quick-cut montage",
+        "short-form showcase"
+      ]
+    },
+    {
+      "id": "BGM-052",
+      "descriptionEn": "Leave space around slow, quiet visuals. Pair it with meditation footage, spa scenes and wellness videos where stillness matters.",
+      "tagsEn": [
+        "meditation",
+        "wellness",
+        "spa",
+        "stillness",
+        "calm"
+      ],
+      "videoScenesEn": [
+        "Meditation video",
+        "spa atmosphere footage",
+        "slow wellness montage"
+      ]
+    },
+    {
+      "id": "BGM-053",
+      "descriptionEn": "Give a personal story room to unfold without crowding the speaker. Try it behind documentary scenes, interviews and behind-the-scenes footage.",
+      "tagsEn": [
+        "documentary",
+        "interview",
+        "storytelling",
+        "behind the scenes",
+        "subtle"
+      ],
+      "videoScenesEn": [
+        "Documentary interview",
+        "maker story",
+        "behind-the-scenes video"
+      ]
+    },
+    {
+      "id": "BGM-054",
+      "descriptionEn": "Hold a little suspense before the next scene reveals the answer. Use it for story transitions, pauses before a discovery and short narrative edits.",
+      "tagsEn": [
+        "storytelling",
+        "suspense",
+        "tension",
+        "transition",
+        "short film"
+      ],
+      "videoScenesEn": [
+        "Short-film transition",
+        "pre-reveal scene",
+        "narrative turning point"
+      ]
+    },
+    {
+      "id": "BGM-055",
+      "descriptionEn": "Give strong movement a focused sense of momentum rather than a rough edge. Pair it with outdoor action, garage projects and sports footage.",
+      "tagsEn": [
+        "sports",
+        "outdoor",
+        "automotive",
+        "diy",
+        "bold"
+      ],
+      "videoScenesEn": [
+        "Outdoor action montage",
+        "garage project video",
+        "sports recap"
+      ]
+    },
+    {
+      "id": "BGM-056",
+      "descriptionEn": "Give visual transitions a sleek, contemporary setting. Try it with fashion sequences, motion graphics and modern product footage.",
+      "tagsEn": [
+        "motion graphics",
+        "modern",
+        "fashion",
+        "product video",
+        "transition"
+      ],
+      "videoScenesEn": [
+        "Motion-graphics sequence",
+        "fashion montage",
+        "brand introduction video"
+      ]
+    },
+    {
+      "id": "BGM-057",
+      "descriptionEn": "End an encouraging message with a sense of possibility. Use it behind education recaps, community stories and positive announcements.",
+      "tagsEn": [
+        "hopeful",
+        "community",
+        "education",
+        "announcement",
+        "uplifting"
+      ],
+      "videoScenesEn": [
+        "Community recap",
+        "educational highlight video",
+        "positive announcement"
+      ]
+    },
+    {
+      "id": "BGM-058",
+      "descriptionEn": "Keep a presentation centered on its information while maintaining a sense of continuity. Try it in recorded service explanations, video lessons and slide-based videos.",
+      "tagsEn": [
+        "presentation video",
+        "education",
+        "business",
+        "explainer",
+        "clear"
+      ],
+      "videoScenesEn": [
+        "Recorded slide walkthrough",
+        "service explanation video",
+        "recorded educational presentation"
+      ]
+    },
+    {
+      "id": "BGM-059",
+      "descriptionEn": "Make small discoveries and hands-on projects feel welcoming and fun. Pair it with family-friendly craft demonstrations and learning videos.",
+      "tagsEn": [
+        "kids learning",
+        "craft",
+        "family",
+        "tutorial",
+        "playful"
+      ],
+      "videoScenesEn": [
+        "Craft tutorial",
+        "learning activity video",
+        "family project recap"
+      ]
+    },
+    {
+      "id": "BGM-060",
+      "descriptionEn": "Let night-time city footage keep its quiet afterglow. Pair it with street lights, evening walks and urban travel scenes that invite a slower look.",
+      "tagsEn": [
+        "night",
+        "urban",
+        "city walk",
+        "travel",
+        "atmosphere"
+      ],
+      "videoScenesEn": [
+        "Night-walk video",
+        "evening city montage",
+        "urban travel recap"
+      ]
+    }
+  ]
+}

@@ -24,6 +24,13 @@ jobs:
         run: python3 music-shop/build.py
       - name: Validate actual original site export and safety conditions
         run: python3 -m unittest discover -s music-shop -p 'test_*.py' -v
+      - name: Check jukebox JavaScript syntax
+        run: node --check docs/site.js
+      - name: Verify bilingual jukebox copy and search contracts
+        run: >-
+          python3 tests/test_site.py
+          MusicOnlySiteTests.test_english_listing_copy_matches_r24_snapshot_for_all_60_tracks
+          MusicOnlySiteTests.test_jukebox_bilingual_copy_toggle_and_cross_language_search
       - name: Confirm no paid source audio is in public output
         run: |
           if find music-shop/dist -type f \( -iname '*.mp3' -o -iname '*.wav' -o -iname '*.flac' -o -iname '*.m4a' \) | grep -q .; then

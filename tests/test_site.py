@@ -256,5 +256,38 @@ class MusicOnlySiteTests(unittest.TestCase):
         for required in ("/music/","/journal/","/support/","/legal/","/privacy/","/terms/","/refund/","/tokusho/","/disclosure/"):
             self.assertIn(required,sitemap)
 
+
+    def test_english_listing_copy_matches_r24_snapshot_for_all_60_tracks(self):
+        data=json.loads((DOCS/"data/tracks.json").read_text(encoding="utf-8"))
+        reference=json.loads((ROOT/"tests/fixtures/r24_english_copy_reference.json").read_text(encoding="utf-8"))
+        records=reference["records"]
+        expected={row["id"]:row for row in records}
+        self.assertEqual(len(records),60)
+        self.assertEqual(len(expected),60)
+        self.assertEqual({x["id"] for x in data["tracks"]},set(expected))
+        for track in data["tracks"]:
+            source=expected[track["id"]]
+            self.assertEqual(track.get("descriptionEn"),source["descriptionEn"],track["id"])
+            self.assertEqual(track.get("tagsEn"),source["tagsEn"],track["id"])
+            self.assertEqual(track.get("videoScenesEn"),source["videoScenesEn"],track["id"])
+            self.assertEqual(len(track["tagsEn"]),5,track["id"])
+            self.assertEqual(len(track["videoScenesEn"]),3,track["id"])
+
+    def test_jukebox_bilingual_copy_toggle_and_cross_language_search(self):
+        music=(DOCS/"music/index.html").read_text(encoding="utf-8")
+        script=(DOCS/"site.js").read_text(encoding="utf-8")
+        self.assertIn('data-track-language',music)
+        self.assertIn('<option value="ja" selected>日本語</option>',music)
+        self.assertIn('<option value="en">English</option>',music)
+        self.assertIn("function copyFor(track)",script)
+        self.assertIn("track.descriptionEn",script)
+        self.assertIn("track.descriptionJa",script)
+        self.assertIn("track.tagsEn",script)
+        self.assertIn("track.videoScenesEn",script)
+        self.assertIn('languageSelect.addEventListener("change"',script)
+        self.assertIn("track.sceneJa",script)
+        self.assertIn("purchase.href=track.purchaseUrl",script)
+
+
 if __name__=="__main__":
     unittest.main()
