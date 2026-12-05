@@ -1,9 +1,20 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-05T01:51:07.297088+00:00",
+  "generatedAt": "2026-12-05T10:46:28.050311+00:00",
   "source": "github-hosted-public-market-snapshot",
   "used": [],
-  "newItems": [],
+  "newItems": [
+    {
+      "title": "Amazon.co.jp: BenQ TK705STi 4K 短焦点プロジェクター 家庭用/3000ANSIルーメン/LED/自動縦横台形補正/Google TV | VGP2026金賞,HDR-Pro,オートフォーカス,自動シネマモード,Rec709 98%,デジタルズーム,家庭用プロジェクター,4Kプロジェクター, ホームシアター,ベンキュージャパン : 家電＆カメラ",
+      "model": "BenQ TK705STi",
+      "market": "amazon",
+      "marketLabel": "Amazon",
+      "price": 11383,
+      "priceStatus": "new_market",
+      "imageUrl": null,
+      "url": "https://www.amazon.co.jp/%E3%83%99%E3%83%B3%E3%82%AD%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3-TK705STi-%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC-3000ANSI%E3%83%AB%E3%83%BC%E3%83%A1%E3%83%B3-%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%BA%E3%83%BC%E3%83%A0%E5%AF%BE%E5%BF%9C/dp/B0FS1HHJBN"
+    }
+  ],
   "observedUsed": [
     {
       "title": "BenQ TK705STi 4K 短焦点プロジェクター 家庭用/3000ANSIルーメン/LED/自動縦横台形補正/Googlep｜Yahoo!フリマ（旧PayPayフリマ）",
@@ -38,7 +49,16 @@
         "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/user/097632e62078d8f5a38136798f3b714c4d8db9107808c105c519a6b33baf3442/i-img500x500-17917178845397yqksyk275.jpg",
         "url": "https://paypayfleamarket.yahoo.co.jp/item/r1247955893"
       },
-      "bestNew": null
+      "bestNew": {
+        "title": "Amazon.co.jp: BenQ TK705STi 4K 短焦点プロジェクター 家庭用/3000ANSIルーメン/LED/自動縦横台形補正/Google TV | VGP2026金賞,HDR-Pro,オートフォーカス,自動シネマモード,Rec709 98%,デジタルズーム,家庭用プロジェクター,4Kプロジェクター, ホームシアター,ベンキュージャパン : 家電＆カメラ",
+        "model": "BenQ TK705STi",
+        "market": "amazon",
+        "marketLabel": "Amazon",
+        "price": 11383,
+        "priceStatus": "new_market",
+        "imageUrl": null,
+        "url": "https://www.amazon.co.jp/%E3%83%99%E3%83%B3%E3%82%AD%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3-TK705STi-%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC-3000ANSI%E3%83%AB%E3%83%BC%E3%83%A1%E3%83%B3-%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%BA%E3%83%BC%E3%83%A0%E5%AF%BE%E5%BF%9C/dp/B0FS1HHJBN"
+      }
     },
     {
       "model": "BenQ TK710STi",
