@@ -1,18 +1,18 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-09T21:06:08.421933+00:00",
+  "generatedAt": "2026-12-14T07:58:58.953631+00:00",
   "source": "github-hosted-public-market-snapshot",
   "used": [],
   "newItems": [
     {
-      "title": "Amazon.co.jp: エプソン ドリーミオ ホームプロジェクター EH-LS800B 4KE 4000lm | : 家電＆カメラ",
-      "model": "Epson EH-LS800",
+      "title": "Amazon.co.jp: BenQ TK705STi 4K 短焦点プロジェクター 家庭用/3000ANSIルーメン/LED/自動縦横台形補正/Google TV | VGP2026金賞,HDR-Pro,オートフォーカス,自動シネマモード,Rec709 98%,デジタルズーム,家庭用プロジェクター,4Kプロジェクター, ホームシアター,ベンキュージャパン : 家電＆カメラ",
+      "model": "BenQ TK705STi",
       "market": "amazon",
       "marketLabel": "Amazon",
-      "price": 285000,
+      "price": 11383,
       "priceStatus": "new_market",
       "imageUrl": null,
-      "url": "https://www.amazon.co.jp/%E3%82%A8%E3%83%97%E3%82%BD%E3%83%B3-%E3%83%89%E3%83%AA%E3%83%BC%E3%83%9F%E3%82%AA-%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC-EH-LS800B-4KE-4000lm/dp/B0BFWZHF45"
+      "url": "https://www.amazon.co.jp/%E3%83%99%E3%83%B3%E3%82%AD%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3-TK705STi-%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC-3000ANSI%E3%83%AB%E3%83%BC%E3%83%A1%E3%83%B3-%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%BA%E3%83%BC%E3%83%A0%E5%AF%BE%E5%BF%9C/dp/B0FS1HHJBN"
     }
   ],
   "observedUsed": [],
@@ -29,7 +29,16 @@
       "strongBuy": 130000,
       "consider": 145000,
       "bestUsed": null,
-      "bestNew": null
+      "bestNew": {
+        "title": "Amazon.co.jp: BenQ TK705STi 4K 短焦点プロジェクター 家庭用/3000ANSIルーメン/LED/自動縦横台形補正/Google TV | VGP2026金賞,HDR-Pro,オートフォーカス,自動シネマモード,Rec709 98%,デジタルズーム,家庭用プロジェクター,4Kプロジェクター, ホームシアター,ベンキュージャパン : 家電＆カメラ",
+        "model": "BenQ TK705STi",
+        "market": "amazon",
+        "marketLabel": "Amazon",
+        "price": 11383,
+        "priceStatus": "new_market",
+        "imageUrl": null,
+        "url": "https://www.amazon.co.jp/%E3%83%99%E3%83%B3%E3%82%AD%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3-TK705STi-%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC-3000ANSI%E3%83%AB%E3%83%BC%E3%83%A1%E3%83%B3-%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%BA%E3%83%BC%E3%83%A0%E5%AF%BE%E5%BF%9C/dp/B0FS1HHJBN"
+      }
     },
     {
       "model": "BenQ TK710STi",
@@ -78,16 +87,7 @@
       "strongBuy": null,
       "consider": null,
       "bestUsed": null,
-      "bestNew": {
-        "title": "Amazon.co.jp: エプソン ドリーミオ ホームプロジェクター EH-LS800B 4KE 4000lm | : 家電＆カメラ",
-        "model": "Epson EH-LS800",
-        "market": "amazon",
-        "marketLabel": "Amazon",
-        "price": 285000,
-        "priceStatus": "new_market",
-        "imageUrl": null,
-        "url": "https://www.amazon.co.jp/%E3%82%A8%E3%83%97%E3%82%BD%E3%83%B3-%E3%83%89%E3%83%AA%E3%83%BC%E3%83%9F%E3%82%AA-%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC-EH-LS800B-4KE-4000lm/dp/B0BFWZHF45"
-      }
+      "bestNew": null
     },
     {
       "model": "BenQ X3100i",
