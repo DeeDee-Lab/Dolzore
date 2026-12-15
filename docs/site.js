@@ -202,7 +202,7 @@
     const meta=box.querySelector("[data-market-meta]");
     const decision=box.querySelector("[data-market-decision]");
     const used=box.querySelector("[data-market-used]");
-    const fresh=box.querySelector("[data-market-new]");
+    const freshTarget=box.querySelector("[data-market-new]");
     const targetBoard=box.querySelector("[data-market-targets]");
     const statusLabel={
       strong_buy:"買い",
@@ -218,7 +218,8 @@
       market_price:"watch",
       new_market:"new"
     };
-    const yen=v=>Number.isFinite(Number(v))?"¥"+Number(v).toLocaleString("ja-JP"):"—";
+    const validPrice=v=>typeof v==="number"&&Number.isFinite(v)&&v>0;
+    const yen=v=>validPrice(v)?"¥"+v.toLocaleString("ja-JP"):"—";
     const fmt=v=>{
       if(!v)return "未同期";
       try{return new Intl.DateTimeFormat("ja-JP",{timeZone:"Asia/Tokyo",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}).format(new Date(v))}
@@ -267,9 +268,9 @@
       }else if(observed.length){
         item=observed[0];
         const s=summaries.find(x=>x.model===item.model)||{};
-        const limit=Number(s.consider);
+        const limit=s.consider;
         label="今は待ち";headline=item.model+" 現在 "+yen(item.price);
-        detail=Number.isFinite(limit)&&limit>0 ? "検討上限 "+yen(limit)+" を "+yen(Number(item.price)-limit)+" 上回っています。" : "販売中価格は確認できました。買い目安は未設定です。";
+        detail=validPrice(item.price)&&validPrice(limit)&&item.price>limit ? "検討上限 "+yen(limit)+" を "+yen(item.price-limit)+" 上回っています。" : !validPrice(item.price) ? "現在価格は未確認です。" : !validPrice(limit) ? "販売中価格は確認できました。買い目安は未設定です。" : "販売中価格は確認できました。条件を見ながら判断してください。";
       }else if(fresh.length){
         item=fresh[0];
         label="中古は待ち";headline="新品の確認価格 "+yen(item.price);detail=item.model+" / "+(item.marketLabel||item.market||"");
@@ -288,17 +289,17 @@
         const state=currentDecision(s);
         const item=state.item;
         const url=verifiedLink(item);
-        const strong=Number(s.strongBuy);
-        const consider=Number(s.consider);
+        const strong=s.strongBuy;
+        const consider=s.consider;
         const priceBlock=item
           ? '<div class="current '+state.cls+'"><small>現在確認価格</small><b>'+yen(item.price)+'</b><em>'+safeText(item.marketLabel||item.market||"")+'</em></div>'
           : '<div class="current none"><small>現在確認価格</small><b>—</b><em>販売中確認なし</em></div>';
-        const targetBlock=Number.isFinite(strong)&&Number.isFinite(consider)
+        const targetBlock=validPrice(strong)&&validPrice(consider)
           ? '<div><small>強く注目</small><b>〜'+yen(strong)+'</b></div><div><small>検討上限</small><b>〜'+yen(consider)+'</b></div>'
           : '<div class="target-pending"><small>買い目安</small><b>設定中</b></div>';
         const direct=url?'<a class="verified-market-link" href="'+url+'" target="_blank" rel="noopener noreferrer nofollow">販売中の商品を見る →</a>':'';
         const searches=searchLinks(s.model).map(pair=>'<a href="'+pair[1]+'" target="_blank" rel="noopener noreferrer nofollow">'+pair[0]+'で探す ↗</a>').join("");
-        return '<article class="market-target-card is-'+state.cls+'" data-market-model="'+safeText(s.model)+'"><div class="market-target-head"><strong>'+safeText(s.model)+'</strong><span>'+state.label+'</span></div><div class="market-target-prices">'+priceBlock+targetBlock+'</div><div class="market-target-reason">'+(state.cls==="wait"&&item&&Number.isFinite(consider) ? "現在価格は検討上限より高いため、今は待ち。" : state.cls==="buy" ? "買い目安に入っています。" : state.cls==="consider" ? "検討ゾーンに入っています。" : item ? "販売中価格を確認。条件を見ながら判断。" : "販売中を確認できる個体はありません。")+'</div>'+direct+'<div class="market-search-links">'+searches+'</div></article>';
+        return '<article class="market-target-card is-'+state.cls+'" data-market-model="'+safeText(s.model)+'"><div class="market-target-head"><strong>'+safeText(s.model)+'</strong><span>'+state.label+'</span></div><div class="market-target-prices">'+priceBlock+targetBlock+'</div><div class="market-target-reason">'+(state.cls==="wait"&&item&&validPrice(item.price)&&validPrice(consider)&&item.price>consider ? "現在価格は検討上限より高いため、今は待ち。" : state.cls==="buy" ? "買い目安に入っています。" : state.cls==="consider" ? "検討ゾーンに入っています。" : item ? "販売中価格を確認。条件を見ながら判断。" : "販売中を確認できる個体はありません。")+'</div>'+direct+'<div class="market-search-links">'+searches+'</div></article>';
       }).join("");
     };
     const render=(target,items,emptyMessage)=>{
@@ -344,13 +345,13 @@
     readJson("data/smartbuy-projectors.json").then(d=>{
       const recommended=d.used||[];
       const observed=d.observedUsed||recommended;
-      const fresh=d.newItems||[];
+      const freshItems=d.newItems||[];
       const summaries=d.modelSummaries||[];
-      meta.textContent="最終確認 "+fmt(d.generatedAt)+" / 今買ってよい中古 "+recommended.length+"件 / 販売中確認中古 "+observed.length+"件 / 新品 "+fresh.length+"件";
-      renderDecision(summaries,recommended,fresh);
+      meta.textContent="最終確認 "+fmt(d.generatedAt)+" / 今買ってよい中古 "+recommended.length+"件 / 販売中確認中古 "+observed.length+"件 / 新品 "+freshItems.length+"件";
+      renderDecision(summaries,recommended,freshItems);
       renderTargets(summaries);
       render(used,recommended,"今買ってよい中古は0件です。販売中でも高い個体は上の「現在確認価格」に表示します。");
-      render(fresh,fresh,"現在確認できる新品は0件です。");
+      render(freshTarget,freshItems,"現在確認できる新品は0件です。");
       updateProductCards(summaries);
       document.querySelectorAll("[data-market-jump]").forEach(link=>{
         link.addEventListener("click",()=>{
@@ -365,7 +366,7 @@
       if(decision){decision.className="market-decision-summary is-none";decision.innerHTML="<div><span>一時停止</span><strong>市場データを取得できません。</strong><small>記事と買い目安は利用できます。</small></div>"}
       renderTargets([]);
       render(used,[],"市場データを取得できません。");
-      render(fresh,[],"市場データを取得できません。");
+      render(freshTarget,[],"市場データを取得できません。");
     });
   }
 
