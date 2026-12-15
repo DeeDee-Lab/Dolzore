@@ -1,21 +1,31 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-14T07:58:58.953631+00:00",
+  "generatedAt": "2026-12-15T05:13:52.414491+00:00",
   "source": "github-hosted-public-market-snapshot",
   "used": [],
-  "newItems": [
+  "newItems": [],
+  "observedUsed": [
     {
-      "title": "Amazon.co.jp: BenQ TK705STi 4K 短焦点プロジェクター 家庭用/3000ANSIルーメン/LED/自動縦横台形補正/Google TV | VGP2026金賞,HDR-Pro,オートフォーカス,自動シネマモード,Rec709 98%,デジタルズーム,家庭用プロジェクター,4Kプロジェクター, ホームシアター,ベンキュージャパン : 家電＆カメラ",
-      "model": "BenQ TK705STi",
-      "market": "amazon",
-      "marketLabel": "Amazon",
-      "price": 11383,
-      "priceStatus": "new_market",
-      "imageUrl": null,
-      "url": "https://www.amazon.co.jp/%E3%83%99%E3%83%B3%E3%82%AD%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3-TK705STi-%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC-3000ANSI%E3%83%AB%E3%83%BC%E3%83%A1%E3%83%B3-%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%BA%E3%83%BC%E3%83%A0%E5%AF%BE%E5%BF%9C/dp/B0FS1HHJBN"
+      "title": "ViewSonic X10-4K 短焦点プロジェクター 2400lm ID316｜Yahoo!フリマ（旧PayPayフリマ）",
+      "model": "ViewSonic X10-4K",
+      "market": "yahoo_flea",
+      "marketLabel": "Yahoo!フリマ",
+      "price": 78000,
+      "priceStatus": "over_target",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/d4f3efa007fd85e6af75552f41f6035073b9d927/i-img1200x1197-1795359468024d2i3q8.jpg",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z729843688"
+    },
+    {
+      "title": "【美品】BenQ TK710STi 4Kレーザー短焦点プロジェクター｜Yahoo!フリマ（旧PayPayフリマ）",
+      "model": "BenQ TK710STi",
+      "market": "yahoo_flea",
+      "marketLabel": "Yahoo!フリマ",
+      "price": 195000,
+      "priceStatus": "over_target",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/76f1c6b09e92d8c25ca86c3bd70fc2badaefe938/i-img1200x900-1797250237102j97up8.jpg",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z747680878"
     }
   ],
-  "observedUsed": [],
   "modelSummaries": [
     {
       "model": "BenQ TK700STi",
@@ -29,22 +39,22 @@
       "strongBuy": 130000,
       "consider": 145000,
       "bestUsed": null,
-      "bestNew": {
-        "title": "Amazon.co.jp: BenQ TK705STi 4K 短焦点プロジェクター 家庭用/3000ANSIルーメン/LED/自動縦横台形補正/Google TV | VGP2026金賞,HDR-Pro,オートフォーカス,自動シネマモード,Rec709 98%,デジタルズーム,家庭用プロジェクター,4Kプロジェクター, ホームシアター,ベンキュージャパン : 家電＆カメラ",
-        "model": "BenQ TK705STi",
-        "market": "amazon",
-        "marketLabel": "Amazon",
-        "price": 11383,
-        "priceStatus": "new_market",
-        "imageUrl": null,
-        "url": "https://www.amazon.co.jp/%E3%83%99%E3%83%B3%E3%82%AD%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3-TK705STi-%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC-3000ANSI%E3%83%AB%E3%83%BC%E3%83%A1%E3%83%B3-%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%BA%E3%83%BC%E3%83%A0%E5%AF%BE%E5%BF%9C/dp/B0FS1HHJBN"
-      }
+      "bestNew": null
     },
     {
       "model": "BenQ TK710STi",
       "strongBuy": 160000,
       "consider": 180000,
-      "bestUsed": null,
+      "bestUsed": {
+        "title": "【美品】BenQ TK710STi 4Kレーザー短焦点プロジェクター｜Yahoo!フリマ（旧PayPayフリマ）",
+        "model": "BenQ TK710STi",
+        "market": "yahoo_flea",
+        "marketLabel": "Yahoo!フリマ",
+        "price": 195000,
+        "priceStatus": "over_target",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/76f1c6b09e92d8c25ca86c3bd70fc2badaefe938/i-img1200x900-1797250237102j97up8.jpg",
+        "url": "https://paypayfleamarket.yahoo.co.jp/item/z747680878"
+      },
       "bestNew": null
     },
     {
@@ -58,7 +68,16 @@
       "model": "ViewSonic X10-4K",
       "strongBuy": 60000,
       "consider": 65000,
-      "bestUsed": null,
+      "bestUsed": {
+        "title": "ViewSonic X10-4K 短焦点プロジェクター 2400lm ID316｜Yahoo!フリマ（旧PayPayフリマ）",
+        "model": "ViewSonic X10-4K",
+        "market": "yahoo_flea",
+        "marketLabel": "Yahoo!フリマ",
+        "price": 78000,
+        "priceStatus": "over_target",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/d4f3efa007fd85e6af75552f41f6035073b9d927/i-img1200x1197-1795359468024d2i3q8.jpg",
+        "url": "https://paypayfleamarket.yahoo.co.jp/item/z729843688"
+      },
       "bestNew": null
     },
     {
