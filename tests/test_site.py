@@ -65,22 +65,22 @@ class MusicOnlySiteTests(unittest.TestCase):
             self.assertNotIn("downloads"+"/"+"bgm",text,p)
             self.assertNotIn("dolzore"+"."+"lovable"+".app",text,p)
 
-    def test_home_and_music_surface_are_music_only(self):
+    def test_closed_home_and_retained_music_assets(self):
         home=(DOCS/"index.html").read_text(encoding="utf-8")
         music=(DOCS/"music/index.html").read_text(encoding="utf-8")
-        self.assertIn("data-jukebox",music)
-        self.assertIn("data-town-canvas",home)
+        self.assertIn("DOLZORE — Closed",home)
+        self.assertIn("この旧公開サイトは閉鎖されています。新しいUnity版は公開準備中です。",home)
+        self.assertIn('name="robots" content="noindex,nofollow,',home)
+        for marker in ("data-town-canvas","town-game.js","data-world-label-layer"):
+            self.assertNotIn(marker,home)
         game=(DOCS/"town-game.js").read_text(encoding="utf-8")
         self.assertIn("dolzore-characters.png",game)
         for name in ("SORA","MELO","YUZU","PON"):
-            self.assertIn(name,home+game)
-        self.assertIn("town-game.js",home)
-        self.assertIn("data-world-label-layer",home)
-        self.assertIn('id:"bar"',game)
-        self.assertIn('id:"journal"',game)
-        self.assertIn('id:"river"',game)
-        self.assertIn('id:"station"',game)
+            self.assertIn(name,game)
+        for location in ('id:"bar"','id:"journal"','id:"river"','id:"station"'):
+            self.assertIn(location,game)
         self.assertIn("dolzore-first-town.png",game)
+        self.assertIn("data-jukebox",music)
         self.assertIn("dolzore-jukebox.png",music)
         self.assertNotIn("dolzore-town.svg",home)
         self.assertNotIn("dolzore-jukebox.svg",music)
@@ -166,25 +166,50 @@ class MusicOnlySiteTests(unittest.TestCase):
         self.assertIn("used",snapshot)
         self.assertIn("newItems",snapshot)
 
-    def test_approved_search_pages_are_indexable(self):
-        approved=(
-            DOCS/"index.html",
-            DOCS/"journal/index.html",
-            DOCS/"journal/projector-150inch-4k-2026/index.html",
+    def test_closed_legacy_indexing_policy_and_retained_journal_metadata(self):
+        from html.parser import HTMLParser
+        import xml.etree.ElementTree as ET
+
+        class PageMetadata(HTMLParser):
+            def __init__(self):
+                super().__init__()
+                self.robots=[]
+                self.canonicals=[]
+            def handle_starttag(self,tag,attrs):
+                a=dict(attrs)
+                if tag=="meta" and (a.get("name") or "").lower()=="robots":
+                    self.robots.append({v.strip().lower() for v in (a.get("content") or "").split(",")})
+                if tag=="link" and "canonical" in (a.get("rel") or "").lower().split():
+                    self.canonicals.append(a.get("href"))
+
+        home=(DOCS/"index.html").read_text(encoding="utf-8")
+        metadata=PageMetadata()
+        metadata.feed(home)
+        self.assertEqual(len(metadata.robots),1)
+        self.assertTrue({"noindex","nofollow","noarchive","nosnippet","noimageindex"} <= metadata.robots[0])
+        self.assertFalse({"index","follow"} & metadata.robots[0])
+        self.assertIn("DOLZORE — Closed",home)
+        self.assertIn("この旧公開サイトは閉鎖されています。新しいUnity版は公開準備中です。",home)
+
+        retained=(
+            ("journal/index.html","https://deedee-lab.github.io/Dolzore/journal/"),
+            ("journal/projector-150inch-4k-2026/index.html","https://deedee-lab.github.io/Dolzore/journal/projector-150inch-4k-2026/"),
         )
-        for p in approved:
-            text=p.read_text(encoding="utf-8").lower()
-            self.assertNotIn('name="robots" content="noindex',text,p)
-            self.assertIn('name="robots" content="index,follow',text,p)
-            self.assertIn('rel="canonical"',text,p)
+        for path,canonical in retained:
+            metadata=PageMetadata()
+            metadata.feed((DOCS/path).read_text(encoding="utf-8"))
+            self.assertEqual(len(metadata.robots),1,path)
+            self.assertTrue({"index","follow"} <= metadata.robots[0],path)
+            self.assertFalse({"noindex","nofollow"} & metadata.robots[0],path)
+            self.assertEqual(metadata.canonicals,[canonical],path)
 
         robots=(DOCS/"robots.txt").read_text(encoding="utf-8")
-        self.assertIn("Allow: /",robots)
-        self.assertNotIn("Disallow: /",robots)
-        self.assertIn("https://deedee-lab.github.io/Dolzore/sitemap.xml",robots)
+        directives=[line.split("#",1)[0].strip().lower() for line in robots.splitlines()]
+        self.assertEqual([line for line in directives if line],["user-agent: *","disallow: /"])
 
-        sitemap=(DOCS/"sitemap.xml").read_text(encoding="utf-8")
-        self.assertIn("/journal/projector-150inch-4k-2026/",sitemap)
+        sitemap=ET.parse(DOCS/"sitemap.xml").getroot()
+        self.assertEqual(sitemap.tag,"{http://www.sitemaps.org/schemas/sitemap/0.9}urlset")
+        self.assertEqual(len(sitemap),0)
 
     def test_electronics_journal_decision_ui_contract(self):
         journal=(DOCS/"journal/index.html").read_text(encoding="utf-8")
@@ -216,6 +241,7 @@ class MusicOnlySiteTests(unittest.TestCase):
                 self.assertTrue(str(image).startswith("https://"))
 
     def test_smartbuy_instant_price_decision_contract(self):
+        import math
         article=(DOCS/"journal/projector-150inch-4k-2026/index.html").read_text(encoding="utf-8")
         script=(DOCS/"site.js").read_text(encoding="utf-8")
         snapshot=json.loads((DOCS/"data/smartbuy-projectors.json").read_text(encoding="utf-8"))
@@ -232,11 +258,38 @@ class MusicOnlySiteTests(unittest.TestCase):
 
         self.assertGreaterEqual(snapshot.get("schemaVersion",0),3)
         self.assertIn("observedUsed",snapshot)
-        self.assertEqual(len(snapshot.get("modelSummaries",[])),10)
-        self.assertEqual(len(snapshot.get("targets",[])),10)
-        self.assertEqual(len(snapshot.get("trackedModels",[])),10)
+        expected=[
+            "BenQ TK700STi","BenQ TK705STi","BenQ TK710STi","Optoma UHD35STx",
+            "ViewSonic X10-4K","XGIMI AURA","XGIMI HORIZON S Max","JMGO N1S Ultra 4K",
+            "Epson EH-LS800","BenQ X3100i","NOMVDIC P1000","BenQ X500i",
+            "Optoma GT2160HDR","BenQ W2720i",
+        ]
+        for key in ("modelSummaries","targets","trackedModels"):
+            self.assertIsInstance(snapshot.get(key),list,key)
+            self.assertEqual(len(snapshot[key]),14,key)
+        tracked=snapshot["trackedModels"]
+        self.assertEqual(len(set(tracked)),14)
+        self.assertEqual(set(tracked),set(expected))
+        for key in ("targets","modelSummaries"):
+            for row in snapshot[key]:
+                self.assertIsInstance(row,dict,key)
+                self.assertIn("model",row,key)
+            self.assertEqual([row["model"] for row in snapshot[key]],tracked,key)
 
-        with_threshold=[x for x in snapshot["targets"] if x.get("strongBuy") is not None and x.get("consider") is not None]
+        with_threshold=[]
+        for target,summary in zip(snapshot["targets"],snapshot["modelSummaries"]):
+            model=target["model"]
+            for key in ("strongBuy","consider"):
+                self.assertIn(key,target,model)
+                self.assertIn(key,summary,model)
+                self.assertEqual(target[key],summary[key],model)
+                for value in (target[key],summary[key]):
+                    if value is not None:
+                        self.assertTrue(type(value) in (int,float) and math.isfinite(value) and value>0,model)
+            strong,consider=target["strongBuy"],target["consider"]
+            if strong is not None and consider is not None:
+                self.assertLessEqual(strong,consider,model)
+                with_threshold.append(target)
         self.assertGreaterEqual(len(with_threshold),6)
 
     def test_product_media_manifest_has_real_photos(self):
@@ -249,12 +302,18 @@ class MusicOnlySiteTests(unittest.TestCase):
             self.assertTrue(str(row["imageUrl"]).startswith("https://"))
             self.assertTrue(str(row["sourceUrl"]).startswith("https://"))
 
-    def test_sitemap_excludes_stopped_non_music_lanes(self):
+    def test_closed_legacy_sitemap_is_empty(self):
+        import xml.etree.ElementTree as ET
         sitemap=(DOCS/"sitemap.xml").read_text(encoding="utf-8")
         for blocked in ("business","apps","buying-guide","smartbuy","qa","about"):
             self.assertNotIn(blocked,sitemap.lower())
-        for required in ("/music/","/journal/","/support/","/legal/","/privacy/","/terms/","/refund/","/tokusho/","/disclosure/"):
-            self.assertIn(required,sitemap)
+        root=ET.fromstring(sitemap)
+        ns="{http://www.sitemaps.org/schemas/sitemap/0.9}"
+        self.assertEqual(root.tag,ns+"urlset")
+        self.assertEqual(len(root),0)
+        self.assertEqual(len(root.findall(".//"+ns+"url")),0)
+        self.assertEqual(len(root.findall(".//"+ns+"loc")),0)
+        self.assertFalse((root.text or "").strip())
 
 if __name__=="__main__":
     unittest.main()
