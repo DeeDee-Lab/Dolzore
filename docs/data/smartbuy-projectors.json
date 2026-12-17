@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-17T02:29:44.809434+00:00",
+  "generatedAt": "2026-12-17T09:56:13.155728+00:00",
   "source": "github-hosted-public-market-snapshot",
   "used": [],
   "newItems": [],
@@ -10,7 +10,7 @@
       "model": "ViewSonic X10-4K",
       "market": "yahoo_flea",
       "marketLabel": "Yahoo!フリマ",
-      "price": 78000,
+      "price": 75000,
       "priceStatus": "over_target",
       "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/d4f3efa007fd85e6af75552f41f6035073b9d927/i-img1200x1197-1795359468024d2i3q8.jpg",
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z729843688"
@@ -73,7 +73,7 @@
         "model": "ViewSonic X10-4K",
         "market": "yahoo_flea",
         "marketLabel": "Yahoo!フリマ",
-        "price": 78000,
+        "price": 75000,
         "priceStatus": "over_target",
         "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/d4f3efa007fd85e6af75552f41f6035073b9d927/i-img1200x1197-1795359468024d2i3q8.jpg",
         "url": "https://paypayfleamarket.yahoo.co.jp/item/z729843688"
