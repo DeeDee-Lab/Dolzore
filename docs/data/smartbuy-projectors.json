@@ -1,9 +1,20 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-19T14:15:38.539043+00:00",
+  "generatedAt": "2026-12-19T18:31:04.749599+00:00",
   "source": "github-hosted-public-market-snapshot",
   "used": [],
-  "newItems": [],
+  "newItems": [
+    {
+      "title": "Amazon.co.jp: エプソン ドリーミオ ホームプロジェクター EH-LS800B 4KE 4000lm | : 家電＆カメラ",
+      "model": "Epson EH-LS800",
+      "market": "amazon",
+      "marketLabel": "Amazon",
+      "price": 285340,
+      "priceStatus": "new_market",
+      "imageUrl": null,
+      "url": "https://www.amazon.co.jp/%E3%82%A8%E3%83%97%E3%82%BD%E3%83%B3-%E3%83%89%E3%83%AA%E3%83%BC%E3%83%9F%E3%82%AA-%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC-EH-LS800B-4KE-4000lm/dp/B0BFWZHF45"
+    }
+  ],
   "observedUsed": [
     {
       "title": "【美品】BenQ TK710STi 4Kレーザー短焦点プロジェクター｜Yahoo!フリマ（旧PayPayフリマ）",
@@ -87,7 +98,16 @@
       "strongBuy": null,
       "consider": null,
       "bestUsed": null,
-      "bestNew": null
+      "bestNew": {
+        "title": "Amazon.co.jp: エプソン ドリーミオ ホームプロジェクター EH-LS800B 4KE 4000lm | : 家電＆カメラ",
+        "model": "Epson EH-LS800",
+        "market": "amazon",
+        "marketLabel": "Amazon",
+        "price": 285340,
+        "priceStatus": "new_market",
+        "imageUrl": null,
+        "url": "https://www.amazon.co.jp/%E3%82%A8%E3%83%97%E3%82%BD%E3%83%B3-%E3%83%89%E3%83%AA%E3%83%BC%E3%83%9F%E3%82%AA-%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%BF%E3%83%BC-EH-LS800B-4KE-4000lm/dp/B0BFWZHF45"
+      }
     },
     {
       "model": "BenQ X3100i",
