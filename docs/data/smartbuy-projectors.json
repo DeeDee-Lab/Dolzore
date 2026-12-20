@@ -1,10 +1,31 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-20T06:24:50.643067+00:00",
+  "generatedAt": "2026-12-20T13:23:28.964825+00:00",
   "source": "github-hosted-public-market-snapshot",
-  "used": [],
+  "used": [
+    {
+      "title": "【正規品】ViewSonic X10-4K 4Kプロジェクター ID275｜Yahoo!フリマ（旧PayPayフリマ）",
+      "model": "ViewSonic X10-4K",
+      "market": "yahoo_flea",
+      "marketLabel": "Yahoo!フリマ",
+      "price": 63000,
+      "priceStatus": "consider",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0209/users/d4f3efa007fd85e6af75552f41f6035073b9d927/i-img900x1200-1790482942035k4nyje.jpg",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z692891892"
+    }
+  ],
   "newItems": [],
   "observedUsed": [
+    {
+      "title": "【正規品】ViewSonic X10-4K 4Kプロジェクター ID275｜Yahoo!フリマ（旧PayPayフリマ）",
+      "model": "ViewSonic X10-4K",
+      "market": "yahoo_flea",
+      "marketLabel": "Yahoo!フリマ",
+      "price": 63000,
+      "priceStatus": "consider",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0209/users/d4f3efa007fd85e6af75552f41f6035073b9d927/i-img900x1200-1790482942035k4nyje.jpg",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z692891892"
+    },
     {
       "title": "【美品】BenQ TK710STi 4Kレーザー短焦点プロジェクター｜Yahoo!フリマ（旧PayPayフリマ）",
       "model": "BenQ TK710STi",
@@ -58,7 +79,16 @@
       "model": "ViewSonic X10-4K",
       "strongBuy": 60000,
       "consider": 65000,
-      "bestUsed": null,
+      "bestUsed": {
+        "title": "【正規品】ViewSonic X10-4K 4Kプロジェクター ID275｜Yahoo!フリマ（旧PayPayフリマ）",
+        "model": "ViewSonic X10-4K",
+        "market": "yahoo_flea",
+        "marketLabel": "Yahoo!フリマ",
+        "price": 63000,
+        "priceStatus": "consider",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0209/users/d4f3efa007fd85e6af75552f41f6035073b9d927/i-img900x1200-1790482942035k4nyje.jpg",
+        "url": "https://paypayfleamarket.yahoo.co.jp/item/z692891892"
+      },
       "bestNew": null
     },
     {
