@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-23T10:07:03.309499+00:00",
+  "generatedAt": "2026-12-23T17:22:25.154268+00:00",
   "source": "github-hosted-public-market-snapshot",
   "used": [
     {
@@ -25,16 +25,6 @@
       "priceStatus": "consider",
       "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0209/users/d4f3efa007fd85e6af75552f41f6035073b9d927/i-img900x1200-1790482942035k4nyje.jpg",
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z692891892"
-    },
-    {
-      "title": "【美品】BenQ TK710STi 4Kレーザー短焦点プロジェクター｜Yahoo!フリマ（旧PayPayフリマ）",
-      "model": "BenQ TK710STi",
-      "market": "yahoo_flea",
-      "marketLabel": "Yahoo!フリマ",
-      "price": 195000,
-      "priceStatus": "over_target",
-      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/76f1c6b09e92d8c25ca86c3bd70fc2badaefe938/i-img1200x900-1797250237102j97up8.jpg",
-      "url": "https://paypayfleamarket.yahoo.co.jp/item/z747680878"
     }
   ],
   "modelSummaries": [
@@ -56,16 +46,7 @@
       "model": "BenQ TK710STi",
       "strongBuy": 160000,
       "consider": 180000,
-      "bestUsed": {
-        "title": "【美品】BenQ TK710STi 4Kレーザー短焦点プロジェクター｜Yahoo!フリマ（旧PayPayフリマ）",
-        "model": "BenQ TK710STi",
-        "market": "yahoo_flea",
-        "marketLabel": "Yahoo!フリマ",
-        "price": 195000,
-        "priceStatus": "over_target",
-        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/76f1c6b09e92d8c25ca86c3bd70fc2badaefe938/i-img1200x900-1797250237102j97up8.jpg",
-        "url": "https://paypayfleamarket.yahoo.co.jp/item/z747680878"
-      },
+      "bestUsed": null,
       "bestNew": null
     },
     {
